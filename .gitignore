@@ -1,0 +1,5 @@
+# reference screenshots and local tooling — not part of the site
+refrence-ui/
+.claude/
+# original supplied render; the site uses the cut-outs in assets/
+assets/source-truck.png
