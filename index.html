@@ -3,448 +3,200 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Safe Cranes — Lifting & Loading Equipment</title>
-<meta name="description" content="Crane hire, rigging and heavy haul. Engineered lifts from 5 to 500 tonnes.">
+<title>Safe Cranes Sharjah — Buy Lifting & Loading Equipment</title>
+<meta name="description" content="Cranes, hoists, crane components and loaders. Get a fast quote.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#0D0E10; --ink2:#16181B; --ink3:#1D2024;
-  --paper:#F4F2EE; --concrete:#E7E4DE; --stone:#D6D2CA;
-  --steel:#8A8F96; --line:rgba(13,14,16,.12); --line-l:rgba(255,255,255,.14);
-  --sig:#FF5B1F; --sig2:#E2470F; --haz:#FFC21A;
+  --ink:#0D0E10; --paper:#F4F2EE; --concrete:#E7E4DE;
+  --line:rgba(13,14,16,.12); --line-l:rgba(255,255,255,.14);
+  --sig:#FF5B1F; --haz:#FFC21A;
   --f:'Archivo','Arial Narrow',system-ui,sans-serif; --m:'JetBrains Mono',ui-monospace,monospace;
-  --pad:clamp(18px,2.6vw,40px);
-  --ease:cubic-bezier(.2,.7,.1,1);
+  --pad:clamp(18px,2.6vw,40px); --ease:cubic-bezier(.2,.7,.1,1);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
 body{font-family:var(--f);background:var(--paper);color:var(--ink);overflow-x:hidden;font-size:16px;line-height:1.5}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 ::selection{background:var(--sig);color:#fff}
-
-.disp{font-stretch:62%;font-weight:800;text-transform:uppercase;line-height:.84;letter-spacing:-.005em}
+.disp{font-stretch:62%;font-weight:800;text-transform:uppercase;line-height:.88}
 .mono{font-family:var(--m);font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
 .tag{display:inline-flex;align-items:center;gap:8px}
 .tag::before{content:"";width:6px;height:6px;background:var(--sig);border-radius:50%}
-.grain{position:absolute;inset:0;pointer-events:none;opacity:.35;mix-blend-mode:multiply;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-
-/* buttons */
-.btn{display:inline-flex;align-items:center;gap:14px;height:52px;padding:0 8px 0 24px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .5s var(--ease),background .3s}
+.btn{display:inline-flex;align-items:center;gap:14px;height:52px;padding:0 8px 0 24px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .5s var(--ease)}
 .btn .ar{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;transition:transform .5s var(--ease)}
-.btn:hover .ar{transform:rotate(-45deg)}
+.btn:hover{transform:translateY(-2px)}.btn:hover .ar{transform:rotate(-45deg)}
 .btn-ink{background:var(--ink);color:#fff}.btn-ink .ar{background:var(--sig)}
 .btn-sig{background:var(--sig);color:#fff}.btn-sig .ar{background:var(--ink)}
 .btn-ghost{border:1px solid var(--line);padding:0 24px}
-.btn:hover{transform:translateY(-2px)}
 
-/* ───────── NAV ───────── */
-.nav{position:fixed;top:0;left:0;right:0;z-index:50;height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 var(--pad);transition:background .4s,backdrop-filter .4s,border-color .4s;border-bottom:1px solid transparent}
-.nav.solid{background:rgba(244,242,238,.82);backdrop-filter:blur(14px) saturate(1.4);border-color:var(--line)}
-.nav.dark{color:#fff}
-.nav.dark.solid{background:rgba(13,14,16,.72);border-color:var(--line-l)}
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 var(--pad);transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
+.nav.solid{background:rgba(244,242,238,.85);backdrop-filter:blur(14px);border-color:var(--line)}
 .logo{display:flex;align-items:center;gap:12px}
-.logo svg{width:38px;height:38px;flex:none}
-.logo b{display:block;font-stretch:62%;font-weight:800;font-size:25px;letter-spacing:.01em;line-height:.9;text-transform:uppercase}
-.logo small{display:block;font-family:var(--m);font-size:8.5px;letter-spacing:.18em;opacity:.6;margin-top:3px}
-.nav-links{display:flex;gap:6px;padding:6px;border-radius:999px;background:rgba(13,14,16,.05)}
-.nav.dark .nav-links{background:rgba(255,255,255,.08)}
-.nav-links a{padding:9px 16px;border-radius:999px;font-size:14px;font-weight:500;transition:background .3s,color .3s}
+.logo svg{width:36px;height:36px}
+.logo b{font-stretch:62%;font-weight:800;font-size:24px;letter-spacing:.01em;text-transform:uppercase}
+.nav-links{display:flex;gap:4px}
+.nav-links a{padding:9px 16px;border-radius:999px;font-size:14px;font-weight:500;transition:.3s}
 .nav-links a:hover{background:var(--ink);color:#fff}
-.nav.dark .nav-links a:hover{background:#fff;color:var(--ink)}
-.nav-r{display:flex;align-items:center;gap:22px}
-.hotline{text-align:right}
-.hotline span{display:block;font-family:var(--m);font-size:9.5px;letter-spacing:.14em;opacity:.55}
-.hotline b{font-size:14px;font-weight:600}
-.nav .btn{height:46px;font-size:14px}
-.nav .btn .ar{width:32px;height:32px}
-.burger{display:none;width:46px;height:46px;border-radius:50%;background:var(--ink);color:#fff;place-items:center}
+.nav-r{display:flex;align-items:center;gap:20px}
+.nav-r>a:not(.btn){font-size:14px;font-weight:600}
+.nav .btn{height:44px;font-size:14px}.nav .btn .ar{width:30px;height:30px}
 
-/* mobile menu */
-.m-menu{position:fixed;inset:0;z-index:49;background:var(--ink);color:#fff;display:flex;flex-direction:column;justify-content:center;gap:4px;padding:100px var(--pad) 40px;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
-.m-menu.on{opacity:1;visibility:visible}
-.m-menu a:not(.btn){font-stretch:62%;font-weight:800;text-transform:uppercase;font-size:clamp(48px,14vw,72px);line-height:1;padding:4px 0;border-bottom:1px solid var(--line-l)}
-.m-menu .btn{margin-top:28px;align-self:flex-start}
-.m-menu .mono{margin-top:22px;opacity:.5}
-.burger svg path{transition:.3s}
-.burger.x{background:var(--sig)}
-.nav.menu{color:#fff;background:transparent!important;backdrop-filter:none!important;border-color:transparent!important}
-
-/* ───────── HERO ───────── */
-.hero{position:relative;height:100svh;min-height:720px;max-height:1100px;overflow:hidden;background:
-  radial-gradient(120% 80% at 50% 0%,#F7F5F1 0%,#E9E6E0 55%,#DCD8D0 100%)}
-.hero-grid{position:absolute;inset:0;pointer-events:none;
-  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
-  background-size:calc(100%/12) 100%,calc(100%/12) 100%;opacity:.35;mask-image:linear-gradient(#000 40%,transparent)}
-.h-back,.h-front{position:absolute;left:var(--pad);right:var(--pad);font-size:clamp(90px,16.4vw,330px);white-space:nowrap;will-change:transform}
-.h-back{top:clamp(92px,11vh,130px);color:var(--ink);z-index:1}
-.h-front{bottom:clamp(14px,3vh,40px);text-align:right;z-index:4;color:var(--ink)}
-.h-front em{font-style:normal;color:var(--sig)}
-.h-load{position:absolute;left:50%;top:0;width:min(60vw,900px);transform:translateX(-50%);z-index:3;will-change:transform;pointer-events:none}
+/* hero */
+.hero{position:relative;overflow:hidden;min-height:100svh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:20px;padding:110px var(--pad) 60px;background:radial-gradient(120% 80% at 50% 0%,#F7F5F1,#E9E6E0 60%,#DCD8D0)}
+.hero h1{font-size:clamp(64px,9vw,150px);margin:20px 0 24px}
+.hero h1 em{font-style:normal;color:var(--sig)}
+.hero p{font-size:19px;color:#3a3d42;max-width:440px}
+.hero .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:32px}
+.trust{display:flex;gap:36px;margin-top:48px;padding-top:22px;border-top:1px solid var(--line);flex-wrap:wrap}
+.trust b{display:block;font-stretch:62%;font-weight:800;font-size:44px;line-height:.9}
+.trust b sup{font-size:.45em;color:var(--sig);vertical-align:top}
+.trust span{font-family:var(--m);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#6b6f75}
+.h-load{position:relative;width:min(100%,640px);justify-self:center;margin-top:12vh}
 .h-load svg{width:100%;height:auto;overflow:visible}
-.chip{position:absolute;display:flex;align-items:center;gap:10px;padding:9px 14px 9px 10px;border-radius:999px;background:rgba(255,255,255,.62);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.7);box-shadow:0 10px 30px -12px rgba(0,0,0,.25);font-family:var(--m);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;pointer-events:auto}
-.chip i{width:22px;height:22px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
-.chip i::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--sig);box-shadow:0 0 0 4px rgba(255,91,31,.25);animation:pulse 2s infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(255,91,31,0)}}
-.h-meta{position:absolute;left:var(--pad);top:44%;z-index:5;width:min(300px,24vw)}
-.h-meta p{font-size:15px;line-height:1.55;color:#3a3d42;margin:14px 0 24px}
-.h-meta .btns{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
-.h-stats{position:absolute;right:var(--pad);top:40%;z-index:5;width:210px}
-.h-stat{padding:14px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
-.h-stat b{font-stretch:62%;font-weight:800;font-size:44px;line-height:.85}
-.h-stat b sup{font-size:.45em;vertical-align:top;margin-left:2px;color:var(--sig)}
-.h-stat span{font-family:var(--m);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#6b6f75;text-align:right;line-height:1.35}
-.badge{position:absolute;left:var(--pad);bottom:clamp(30px,6vh,60px);z-index:5;width:112px;height:112px}
-.badge svg{width:100%;height:100%;animation:spin 18s linear infinite}
-.badge .core{position:absolute;inset:34px;border-radius:50%;background:var(--sig);display:grid;place-items:center}
-@keyframes spin{to{transform:rotate(360deg)}}
+#hSwing{transform-box:view-box;transform-origin:450px -400px;animation:sway 6s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-1.4deg)}50%{transform:rotate(1.4deg)}}
 
-/* ───────── TICKER ───────── */
-.ticker{background:var(--ink);color:#fff;overflow:hidden;border-top:1px solid #000}
-.ticker-in{display:flex;gap:56px;padding:20px 0;width:max-content;animation:tick 40s linear infinite}
-.ticker-in span{display:flex;align-items:center;gap:56px;font-stretch:62%;font-weight:700;font-size:26px;text-transform:uppercase;letter-spacing:.02em;white-space:nowrap}
-.ticker-in span::after{content:"";width:22px;height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='%23FF5B1F'/%3E%3C/svg%3E") center/contain no-repeat}
-@keyframes tick{to{transform:translateX(-50%)}}
-
-/* ───────── INTRO ───────── */
-.sec{position:relative;padding:clamp(90px,12vw,170px) var(--pad)}
-.sec-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:clamp(40px,5vw,72px);padding-bottom:18px;border-bottom:1px solid var(--line)}
-.intro{display:grid;grid-template-columns:1fr 2.2fr;gap:clamp(30px,5vw,90px)}
-.intro-l{display:flex;flex-direction:column;gap:22px}
-.intro-thumb{width:100%;max-width:280px;aspect-ratio:4/3;border-radius:14px;overflow:hidden;position:relative}
-.intro-thumb img{width:100%;height:100%;object-fit:cover}
-.intro-txt{font-size:clamp(30px,3.6vw,58px);line-height:1.08;font-weight:500;letter-spacing:-.025em;font-stretch:92%}
-.intro-txt .w{color:#BDB8AF;transition:color .25s}
-.intro-txt .w.on{color:var(--ink)}
-.intro-txt .w.hl.on{color:var(--sig)}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(60px,8vw,120px);border-top:1px solid var(--ink)}
-.stat{padding:26px 22px 0 0;border-right:1px solid var(--line);margin-right:22px}
-.stat:last-child{border:0}
-.stat b{display:block;font-stretch:62%;font-weight:800;font-size:clamp(64px,7.4vw,124px);line-height:.85;letter-spacing:-.01em}
-.stat b small{font-size:.42em;color:var(--sig);margin-left:4px}
-.stat p{margin-top:14px;font-size:14px;color:#5a5e64;max-width:220px}
-
-/* ───────── JOURNEY (scroll scene) ───────── */
-.journey{position:relative;height:1000vh;background:var(--concrete)}
-.j-stage{position:sticky;top:0;height:100svh;overflow:hidden}
-.j-sky{position:absolute;inset:0;background:linear-gradient(180deg,#F3F1EC 0%,#E6E2DB 62%,#D9D4CB 100%)}
-.j-sea{position:absolute;inset:0;background:linear-gradient(180deg,#E9EDF2 0%,#D3DBE5 60%,#C2CDDA 100%);opacity:0}
-.j-dusk{position:absolute;inset:0;background:linear-gradient(180deg,#DCD9EC 0%,#E9E1EE 55%,#F1E7E4 100%);opacity:0}
-#jsvg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.j-ui{position:absolute;inset:0;pointer-events:none;z-index:6}
-.j-top{position:absolute;top:92px;left:var(--pad);right:var(--pad);display:flex;justify-content:space-between;align-items:flex-start}
-.j-steps{position:relative;width:min(480px,40vw);height:300px}
-.j-step{position:absolute;left:0;right:0;top:0;padding:22px 26px 24px;border-radius:18px;background:rgba(246,244,240,.72);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);border:1px solid rgba(255,255,255,.7);box-shadow:0 30px 60px -40px rgba(0,0,0,.35);opacity:0;transform:translateY(24px);transition:opacity .6s var(--ease),transform .8s var(--ease)}
-.j-step.on{opacity:1;transform:none}
-.j-step .num{font-family:var(--m);font-size:11px;letter-spacing:.12em;display:flex;gap:10px;align-items:center;margin-bottom:14px}
-.j-step .num b{background:var(--ink);color:#fff;padding:3px 7px;border-radius:4px}
-.j-step h3{font-size:clamp(52px,5.6vw,96px)}
-.j-step p{margin-top:16px;font-size:15.5px;line-height:1.5;color:#3d4046;max-width:360px}
-.hud{width:258px;border-radius:14px;background:rgba(13,14,16,.88);backdrop-filter:blur(10px);color:#fff;padding:16px 18px;font-family:var(--m);box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
-.hud-h{display:flex;justify-content:space-between;font-size:9.5px;letter-spacing:.14em;opacity:.7;padding-bottom:12px;border-bottom:1px solid var(--line-l);margin-bottom:6px}
-.hud-h .live{display:flex;align-items:center;gap:6px;color:var(--sig);opacity:1}
-.hud-h .live::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--sig);animation:blink 1.2s infinite}
-@keyframes blink{50%{opacity:.2}}
-.hud-row{display:flex;justify-content:space-between;align-items:baseline;padding:7px 0;font-size:10px;letter-spacing:.1em;text-transform:uppercase}
-.hud-row span{opacity:.55}
-.hud-row b{font-size:17px;font-weight:500;letter-spacing:0;font-variant-numeric:tabular-nums}
-.hud-row b small{font-size:10px;opacity:.55;margin-left:3px}
-.hud-bar{height:3px;background:rgba(255,255,255,.12);border-radius:3px;margin-top:10px;overflow:hidden}
-.hud-bar i{display:block;height:100%;width:0;background:var(--sig)}
-.j-prog{position:absolute;left:var(--pad);bottom:30px;display:flex;gap:28px;color:#fff;z-index:3}
-.j-prog div{position:relative;font-family:var(--m);font-size:10.5px;letter-spacing:.12em;opacity:.45;transition:opacity .4s;padding-top:12px;width:84px}
-.j-prog div::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:rgba(255,255,255,.2)}
-.j-prog div i{position:absolute;top:0;left:0;height:2px;background:var(--sig);width:0}
-.j-prog div.on{opacity:1}
-.j-hint{position:absolute;right:var(--pad);bottom:30px;color:#fff;font-family:var(--m);font-size:10.5px;letter-spacing:.12em;display:flex;align-items:center;gap:10px;z-index:3}
-.j-hint i{width:1px;height:26px;background:rgba(255,255,255,.4);position:relative;overflow:hidden}
-.j-hint i::after{content:"";position:absolute;left:0;top:-10px;width:1px;height:10px;background:var(--sig);animation:drip 1.6s infinite}
-@keyframes drip{to{top:26px}}
-.j-clouds{position:absolute;inset:0;pointer-events:none;z-index:4}
-.cloud{position:absolute;border-radius:50%;filter:blur(18px);background:radial-gradient(closest-side,#fff 0%,rgba(255,255,255,.96) 45%,rgba(255,255,255,0) 100%)}
-.j-veil{position:absolute;inset:0;z-index:5;pointer-events:none;opacity:0;background:radial-gradient(70% 60% at 50% 48%,rgba(246,243,240,.97) 0%,rgba(240,236,238,.9) 55%,rgba(232,228,236,.7) 100%)}
-.j-end{position:absolute;inset:0;z-index:7;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;opacity:0;pointer-events:none}
-.j-end h2{font-size:clamp(70px,11vw,190px);color:var(--ink)}
-.j-end h2 span{display:block}
-.j-end h2 span:nth-child(2){color:var(--sig)}
-.j-end p{margin:22px 0 30px;max-width:460px;color:#3d4046}
-.j-end.on{pointer-events:auto}
-
-/* aerial: sea → air */
-.j-aerial{position:absolute;inset:0;z-index:2;opacity:0;overflow:hidden;background:#17324a;pointer-events:none}
-.a-layer{position:absolute;inset:-6%;will-change:transform}
-.a-layer img{width:100%;height:100%;object-fit:cover;display:block}
-.a-sea::after,.a-air::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,14,16,.28),transparent 28%,transparent 72%,rgba(13,14,16,.32))}
-.a-air{opacity:0}
-.a-plane,.a-pshadow{position:absolute;left:0;top:0;width:min(40vw,560px);aspect-ratio:862/876;will-change:transform;opacity:0}
-.a-plane img,.a-pshadow img{width:100%;height:100%;object-fit:contain;display:block}
-.a-plane img{filter:brightness(1.12) contrast(1.05) saturate(.9) drop-shadow(0 2px 3px rgba(0,0,0,.25))}
-.a-pshadow{filter:blur(16px)}
-.a-pshadow img{filter:brightness(0)}
-.j-fog{position:absolute;inset:0;z-index:4;pointer-events:none;opacity:0;background:radial-gradient(80% 70% at 50% 50%,#fff 30%,#f3f5f8 100%)}
-
-/* ───────── FLEET ───────── */
-.fleet{background:var(--paper)}
-.fleet-top{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:end;margin-bottom:56px}
-.h2{font-size:clamp(64px,8.6vw,150px)}
+/* sections */
+.sec{padding:clamp(70px,9vw,130px) var(--pad)}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:40px}
+.h2{font-size:clamp(52px,7vw,110px)}
 .h2 em{font-style:normal;color:var(--sig)}
-.fleet-top p{font-size:17px;color:#4a4e54;max-width:440px}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:26px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
 .filters button{height:40px;padding:0 18px;border-radius:999px;border:1px solid var(--line);font-size:14px;font-weight:500;transition:.3s}
 .filters button.on,.filters button:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
-.f-track{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(300px,1fr);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:70px var(--pad) 30px;margin:0 calc(var(--pad)*-1);scrollbar-width:none}
-.f-track::-webkit-scrollbar{display:none}
-.card{--c:#1D2024;--t:#fff;position:relative;scroll-snap-align:start;height:440px;border-radius:6px;color:var(--t);transition:transform .7s var(--ease);display:flex;flex-direction:column;justify-content:space-between;padding:22px 22px 18px;cursor:pointer;
-  background:
-    linear-gradient(180deg,rgba(255,255,255,.12),transparent 18%,transparent 80%,rgba(0,0,0,.18)),
-    repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 5px,transparent 5px 9px,rgba(0,0,0,.14) 9px 14px,transparent 14px 18px),
-    var(--c)}
-.card::before{content:"";position:absolute;inset:0;border:7px solid rgba(0,0,0,.14);border-width:9px 7px 12px;border-radius:6px;pointer-events:none}
-.card .sl{position:absolute;left:0;right:0;bottom:100%;height:70px;pointer-events:none}
-.card .sl svg{width:100%;height:100%;overflow:visible}
-.card:hover{transform:translateY(-26px)}
-.card.hide{display:none}
-.card.w{--c:#ECEAE5;--t:#0D0E10}.card.o{--c:#FF5B1F}.card.s{--c:#5E7A93}.card.k{--c:#16181B}
-.card .row{display:flex;justify-content:space-between;align-items:flex-start;position:relative}
-.card .idx{font-stretch:62%;font-weight:800;font-size:52px;line-height:.8}
-.card .model{font-family:var(--m);font-size:10.5px;letter-spacing:.1em;text-align:right;opacity:.8;line-height:1.6}
-.card h4{font-size:15px;font-weight:600;margin-bottom:2px;position:relative}
-.card .cap{font-stretch:62%;font-weight:800;font-size:118px;line-height:.8;position:relative;letter-spacing:-.01em}
-.card .cap small{font-size:.36em;margin-left:6px;opacity:.75}
-.card dl{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid currentColor;margin-top:16px;padding-top:10px;position:relative}
-.card dl div{border-right:1px solid rgba(127,127,127,.35);padding-right:8px;margin-right:8px}
-.card dl div:last-child{border:0}
-.card dt{font-family:var(--m);font-size:9px;letter-spacing:.1em;opacity:.6;text-transform:uppercase}
-.card dd{font-size:15px;font-weight:600;margin-top:2px}
-.card .go{position:absolute;right:18px;top:50%;width:44px;height:44px;border-radius:50%;background:var(--t);color:var(--c);display:grid;place-items:center;opacity:0;transform:scale(.6);transition:.5s var(--ease)}
-.card:hover .go{opacity:1;transform:none}
-.f-foot{display:flex;justify-content:space-between;align-items:center;margin-top:20px}
-.f-nav{display:flex;gap:8px}
-.f-nav button{width:52px;height:52px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:.3s}
-.f-nav button:hover{background:var(--ink);color:#fff}
 
-/* ───────── PRODUCTS ───────── */
+/* products */
 .prod{background:var(--concrete)}
-.prod .filters button .n{font-family:var(--m);font-size:10px;opacity:.55;margin-left:6px}
 .p-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.p-card{position:relative;display:flex;flex-direction:column;background:#fff;border-radius:16px;overflow:hidden;cursor:pointer;text-align:left;border:1px solid rgba(13,14,16,.06);transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
+.p-card{display:flex;flex-direction:column;background:#fff;border-radius:16px;overflow:hidden;text-align:left;border:1px solid rgba(13,14,16,.06);transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
 .p-card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(13,14,16,.35)}
 .p-card[hidden]{display:none}
-.p-img{position:relative;aspect-ratio:5/4;background:radial-gradient(90% 80% at 50% 45%,#fff 0%,#F1EFEA 70%,#E9E6E0 100%);display:grid;place-items:center;overflow:hidden}
+.p-img{aspect-ratio:5/4;background:radial-gradient(90% 80% at 50% 45%,#fff,#F1EFEA 70%,#E9E6E0);display:grid;place-items:center;overflow:hidden}
 .p-img img{width:78%;height:78%;object-fit:contain;mix-blend-mode:multiply;transition:transform .8s var(--ease)}
 .p-card:hover .p-img img{transform:scale(1.06)}
-.p-img .ix{position:absolute;left:14px;top:12px;font-family:var(--m);font-size:10.5px;letter-spacing:.1em;color:#8a8f96}
-.p-ph{width:100%;height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#1b1d21,#0D0E10);color:#fff}
-.p-ph svg{width:34%;height:auto}
-.p-ph small{position:absolute;bottom:14px;font-family:var(--m);font-size:9.5px;letter-spacing:.14em;opacity:.5}
-.p-body{padding:18px 18px 16px;display:flex;flex-direction:column;gap:10px;flex:1;border-top:1px solid rgba(13,14,16,.06)}
+.p-ph{width:100%;height:100%;display:grid;place-items:center;background:#16181B}.p-ph svg{width:30%}
+.p-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1;border-top:1px solid rgba(13,14,16,.06)}
 .p-body .cat{font-family:var(--m);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--sig)}
-.p-body h3{font-stretch:62%;font-weight:800;text-transform:uppercase;font-size:27px;line-height:.92;letter-spacing:-.005em}
-.p-keys{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
-.p-keys span{font-family:var(--m);font-size:10px;letter-spacing:.06em;padding:5px 9px;border-radius:999px;background:var(--paper);color:#3a3d42}
-.p-go{position:absolute;right:14px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--ink);display:grid;place-items:center;transform:scale(.6);opacity:0;transition:.5s var(--ease)}
-.p-card:hover .p-go{transform:none;opacity:1}
+.p-body h3{font-stretch:62%;font-weight:800;text-transform:uppercase;font-size:26px;line-height:.95}
+.p-body .buy{margin-top:auto;padding-top:10px;font-size:14px;font-weight:600}
 .p-more{display:flex;justify-content:center;margin-top:34px}
 .p-dlg{position:fixed;inset:0;z-index:120;display:grid;place-items:center;padding:24px;visibility:hidden}
 .p-dlg.on{visibility:visible}
-.p-dlg .sh{position:absolute;inset:0;background:rgba(13,14,16,.55);backdrop-filter:blur(6px);opacity:0;transition:opacity .45s}
+.p-dlg .sh{position:absolute;inset:0;background:rgba(13,14,16,.55);backdrop-filter:blur(6px);opacity:0;transition:opacity .4s}
 .p-dlg.on .sh{opacity:1}
-.p-box{position:relative;width:min(1040px,100%);max-height:calc(100svh - 48px);overflow:auto;background:var(--paper);border-radius:22px;display:grid;grid-template-columns:1fr 1fr;transform:translateY(30px) scale(.98);opacity:0;transition:.55s var(--ease)}
+.p-box{position:relative;width:min(980px,100%);max-height:calc(100svh - 48px);overflow:auto;background:var(--paper);border-radius:22px;display:grid;grid-template-columns:1fr 1fr;transform:translateY(30px);opacity:0;transition:.5s var(--ease)}
 .p-dlg.on .p-box{transform:none;opacity:1}
-.p-box .p-img{aspect-ratio:auto;min-height:420px;border-radius:22px 0 0 22px}
-.p-box .p-img img{width:72%;height:72%}
-.p-info{padding:clamp(26px,3.4vw,44px);display:flex;flex-direction:column;gap:16px}
-.p-info h3{font-stretch:62%;font-weight:800;text-transform:uppercase;font-size:clamp(40px,4.6vw,64px);line-height:.88}
-.p-info p{font-size:15.5px;line-height:1.55;color:#3a3d42}
-.p-spec{border-top:1px solid var(--line)}
-.p-spec div{display:grid;grid-template-columns:42% 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px}
+.p-box .p-img{aspect-ratio:auto;min-height:380px}
+.p-info{padding:clamp(24px,3.4vw,44px);display:flex;flex-direction:column;gap:16px}
+.p-info h3{font-stretch:62%;font-weight:800;text-transform:uppercase;font-size:clamp(38px,4.4vw,60px);line-height:.9}
+.p-info p{color:#3a3d42}
+.p-spec div{display:grid;grid-template-columns:38% 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.p-spec div:first-child{border-top:1px solid var(--line)}
 .p-spec dt{font-family:var(--m);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:#6b6f75;padding-top:2px}
 .p-spec dd{font-weight:600}
-.p-hi{display:flex;flex-wrap:wrap;gap:8px}
-.p-hi span{display:inline-flex;align-items:center;gap:8px;height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--line);font-size:13px}
-.p-hi span::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--sig)}
-.p-x{position:absolute;right:14px;top:14px;width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;z-index:2}
-.p-info .btn{align-self:flex-start;margin-top:6px}
+.p-x{position:absolute;right:14px;top:14px;width:42px;height:42px;border-radius:50%;background:var(--ink);display:grid;place-items:center;z-index:2}
+.p-info .btn{align-self:flex-start}
 
-/* ───────── SAFETY ───────── */
-.safety{background:var(--ink);color:#fff;overflow:hidden}
-.safety .sec-head{border-color:var(--line-l)}
-.saf-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(30px,5vw,90px);align-items:stretch}
-.zero{position:relative}
-.zero .big{font-stretch:62%;font-weight:800;font-size:clamp(260px,34vw,560px);line-height:.74;color:var(--sig);letter-spacing:-.03em}
-.zero h3{font-size:clamp(40px,4.4vw,76px);margin-top:28px}
-.zero p{color:rgba(255,255,255,.6);max-width:420px;margin-top:18px}
-.saf-r{display:flex;flex-direction:column;gap:18px}
-.saf-img{position:relative;border-radius:14px;overflow:hidden;flex:1;min-height:320px}
-.saf-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.9) contrast(1.05)}
-.saf-img .ov{position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(13,14,16,.85))}
-.saf-img .cap{position:absolute;left:22px;bottom:20px;right:22px;display:flex;justify-content:space-between;align-items:flex-end}
-.saf-img .cap b{font-stretch:62%;font-weight:800;font-size:40px;text-transform:uppercase;line-height:.9}
-.proto{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line-l);border:1px solid var(--line-l);border-radius:14px;overflow:hidden}
-.proto div{background:var(--ink);padding:22px;transition:background .4s}
-.proto div:hover{background:#1a1c20}
-.proto .n{font-family:var(--m);font-size:10.5px;color:var(--sig);letter-spacing:.1em}
-.proto h5{font-size:18px;font-weight:600;margin:28px 0 6px;letter-spacing:-.01em}
-.proto p{font-size:13.5px;color:rgba(255,255,255,.55);line-height:1.5}
-.certs{display:flex;gap:10px;flex-wrap:wrap;margin-top:50px;padding-top:30px;border-top:1px solid var(--line-l)}
-.certs span{height:44px;padding:0 18px;border:1px solid var(--line-l);border-radius:999px;display:flex;align-items:center;gap:10px;font-family:var(--m);font-size:11px;letter-spacing:.08em}
-.certs span::before{content:"";width:14px;height:14px;border-radius:50%;border:2px solid var(--sig);box-sizing:border-box}
+/* equipment */
+.eq-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.eq{--c:#16181B;--t:#fff;display:flex;flex-direction:column;justify-content:space-between;min-height:340px;padding:22px;border-radius:10px;background:var(--c);color:var(--t)}
+.eq.w{--c:#ECEAE5;--t:#0D0E10}.eq.o{--c:#FF5B1F}.eq.s{--c:#5E7A93}
+.eq .m{font-family:var(--m);font-size:10.5px;letter-spacing:.1em;opacity:.8}
+.eq h4{font-size:16px;font-weight:600;margin-top:60px}
+.eq .cap{font-stretch:62%;font-weight:800;font-size:96px;line-height:.85}
+.eq .cap small{font-size:.36em;margin-left:5px;opacity:.75}
+.eq .specs{font-family:var(--m);font-size:11px;letter-spacing:.06em;opacity:.8;margin:12px 0 18px}
+.eq a{display:flex;justify-content:space-between;align-items:center;border-top:1px solid currentColor;padding-top:14px;font-weight:600;font-size:14px}
+
+/* why */
+.why{background:var(--ink);color:#fff}
+.why-g{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line-l);border:1px solid var(--line-l);border-radius:14px;overflow:hidden;margin-top:40px}
+.why-g div{background:var(--ink);padding:28px 24px 34px}
+.why-g .n{font-family:var(--m);font-size:11px;color:var(--sig);letter-spacing:.1em}
+.why-g h5{font-size:21px;font-weight:600;margin:36px 0 6px;letter-spacing:-.01em}
+.why-g p{font-size:14px;color:rgba(255,255,255,.6)}
 .haz-bar{height:14px;background:repeating-linear-gradient(-45deg,var(--haz) 0 14px,var(--ink) 14px 28px)}
 
-/* ───────── CTA ───────── */
-.cta{background:var(--sig);color:var(--ink);overflow:hidden}
-.cta-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,6vw,110px);align-items:end}
-.cta h2{font-size:clamp(80px,11.4vw,210px)}
-.cta h2 span{display:block}
-.cta h2 span:last-child{color:#fff}
-.cta .lede{font-size:17px;max-width:420px;margin-top:26px}
-.form{background:var(--ink);color:#fff;border-radius:18px;padding:clamp(22px,2.4vw,36px)}
-.form .fh{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+/* cta */
+.cta{background:var(--sig)}
+.cta-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,6vw,100px);align-items:end}
+.cta h2{font-size:clamp(70px,10vw,180px)}
+.cta h2 span{display:block}.cta h2 span:last-child{color:#fff}
+.cta .lede{font-size:18px;max-width:380px;margin-top:22px}
+.form{background:var(--ink);color:#fff;border-radius:18px;padding:clamp(22px,2.4vw,34px)}
 .fg{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
-.fl{position:relative;border-bottom:1px solid var(--line-l);padding:18px 0 10px}
+.fl{border-bottom:1px solid var(--line-l);padding:16px 0 10px}
 .fl.full{grid-column:1/-1}
 .fl label{display:block;font-family:var(--m);font-size:9.5px;letter-spacing:.12em;opacity:.55;text-transform:uppercase;margin-bottom:6px}
 .fl input,.fl select{width:100%;background:none;border:0;outline:0;color:#fff;font:500 17px var(--f);appearance:none}
 .fl select option{color:#000}
 .fl:focus-within{border-color:var(--sig)}
-.seg{display:flex;gap:6px;margin-top:4px;flex-wrap:wrap}
-.seg button{height:34px;padding:0 14px;border-radius:999px;border:1px solid var(--line-l);font-size:13px;transition:.25s}
-.seg button.on{background:var(--sig);border-color:var(--sig);color:#fff}
-.form .btn{width:100%;justify-content:space-between;margin-top:26px}
+.form .btn{width:100%;justify-content:space-between;margin-top:24px}
 .form .note{font-family:var(--m);font-size:9.5px;letter-spacing:.08em;opacity:.45;margin-top:14px;text-align:center}
 
-/* ───────── FOOTER ───────── */
-.foot{background:var(--ink);color:#fff;padding:clamp(70px,8vw,110px) var(--pad) 26px;overflow:hidden}
-.foot-g{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:40px;padding-bottom:60px;border-bottom:1px solid var(--line-l)}
-.foot-g h6{font-family:var(--m);font-size:10px;letter-spacing:.14em;opacity:.45;font-weight:500;margin-bottom:18px;text-transform:uppercase}
-.foot-g a{display:block;padding:5px 0;color:rgba(255,255,255,.78);transition:color .3s}
-.foot-g a:hover{color:var(--sig)}
-.foot-g .big{font-size:clamp(24px,2.2vw,34px);font-weight:500;letter-spacing:-.02em;line-height:1.2;max-width:380px}
-.wordmark{font-stretch:62%;font-weight:800;text-transform:uppercase;font-size:clamp(70px,19.6vw,400px);line-height:.8;letter-spacing:-.01em;margin:46px 0 20px;white-space:nowrap;display:flex;justify-content:space-between;gap:.12em}
-.wordmark span:last-child{color:var(--sig)}
-.foot-b{display:flex;justify-content:space-between;font-family:var(--m);font-size:10px;letter-spacing:.1em;opacity:.45;flex-wrap:wrap;gap:10px}
+/* footer */
+.foot{background:var(--ink);color:#fff;padding:40px var(--pad);display:flex;justify-content:space-between;align-items:flex-start;gap:28px;line-height:1.7;flex-wrap:wrap;font-size:14px}
+.foot .mono{opacity:.5}
+.foot a{color:rgba(255,255,255,.8)}.foot a:hover{color:var(--sig)}
 
-/* reveal */
-.rv{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1.2s var(--ease)}
-.rv.in{opacity:1;transform:none}
-
-.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,120px);background:var(--ink);color:#fff;padding:14px 20px;border-radius:999px;font-size:14px;z-index:99;transition:transform .6s var(--ease);display:flex;gap:10px;align-items:center}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,120px);background:var(--ink);color:#fff;padding:14px 20px;border-radius:999px;font-size:14px;z-index:99;transition:transform .6s var(--ease)}
 .toast.on{transform:translate(-50%,0)}
-.toast::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--sig)}
 
-/* ───────── RESPONSIVE ───────── */
 @media (max-width:1100px){
-  .nav-links,.hotline{display:none}
-  .h-stats{display:none}
-  .p-grid{grid-template-columns:repeat(3,1fr)}
-  .stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border:0}
+  .p-grid,.eq-grid,.why-g{grid-template-columns:repeat(2,1fr)}
+  .nav-links,.nav-r>a:not(.btn){display:none}
 }
 @media (max-width:820px){
-  .nav .btn{display:none}.burger{display:grid}
-  .sec{padding:68px var(--pad)}
-  .sec-head{margin-bottom:30px}
-  .sec-head > span:last-child{display:none}
-  .h2{font-size:clamp(52px,15vw,84px)}
-  .intro-thumb{display:none}
-  .intro-txt{font-size:27px}
-  .stats{margin-top:44px}
-  .stat b{font-size:58px}
-  .stat p{font-size:13px}
-  .fleet-top{margin-bottom:28px;gap:20px}
-  .fleet-top p{font-size:15px}
-  .journey{height:760vh}
-  .j-top{top:76px}
-  .j-steps{height:150px}
-  .j-step{padding:14px 16px;background:rgba(246,244,240,.95);backdrop-filter:none;-webkit-backdrop-filter:none}
-  .j-step .num{margin-bottom:8px}
-  .j-step h3{font-size:38px}
-  .j-step p,.hud{display:none}
-  .cloud{filter:none}
-  .zero .big{font-size:48vw}
-  .zero h3{font-size:36px;margin-top:16px}
-  .saf-img{display:none}
-  .proto{grid-template-columns:1fr 1fr}
-  .proto div{padding:16px}
-  .proto h5{font-size:15px;margin:14px 0 0}
-  .proto p{display:none}
-  .certs{margin-top:30px;padding-top:22px;gap:8px}
-  .certs span{height:36px;padding:0 12px;font-size:9.5px}
-  .cta h2{font-size:21vw}
-  .cta .lede{font-size:15px}
-  .foot{padding-top:56px}
-  .foot-g{gap:26px;padding-bottom:34px}
-  .foot-g > div:nth-child(2),.foot-g > div:nth-child(3){display:none}
-  .wordmark{margin:30px 0 16px}
-  .foot-b{flex-direction:column;gap:6px}
-  .hero{min-height:640px}
-  .h-back,.h-front{font-size:21vw}
-  .h-back{top:100px}
-  .h-load{width:118vw;top:4vh}
-  .h-meta{top:auto;bottom:calc(21vw + 50px);width:auto;right:var(--pad)}
-  .h-meta p{display:none}
-  .h-meta .btns{flex-direction:row}
-  .h-meta .btn{height:46px;font-size:14px;white-space:nowrap;gap:10px}
-  .h-meta .btn .ar{width:32px;height:32px}
-  .h-meta .btn-ghost{padding:0 18px}
-  .badge,.chip{display:none}
-  .intro{grid-template-columns:1fr}
-  .stats{grid-template-columns:1fr 1fr}
-  .j-top{flex-direction:column;gap:14px;top:84px}
-  .j-steps{width:100%}
-  .j-prog{display:none}
-  .a-plane,.a-pshadow{width:78vw}
-  .j-hint{display:none}
-  .fleet-top,.saf-grid,.cta-grid,.foot-g{grid-template-columns:1fr}
-  .p-grid{grid-template-columns:1fr 1fr;gap:10px}
-  .p-body{padding:14px 13px 13px}
-  .p-body h3{font-size:21px}
-  .p-keys span:nth-child(n+2){display:none}
-  .p-box{grid-template-columns:1fr}
-  .p-box .p-img{min-height:240px;border-radius:22px 22px 0 0}
-  .proto{grid-template-columns:1fr}
-  .fg{grid-template-columns:1fr}
+  .hero{grid-template-columns:1fr;padding-top:96px}
+  .h-load{width:94%;margin-top:30px}
+  .hero p{font-size:17px}
+  .trust{gap:24px}.trust b{font-size:36px}
+  .cta-grid,.p-box,.fg{grid-template-columns:1fr}
+  .p-box .p-img{min-height:220px}
+  .p-grid{gap:10px}.p-body h3{font-size:20px}
+  .eq{min-height:300px}.eq .cap{font-size:72px}
+  .nav .btn{padding-left:18px}
 }
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important}
-}
+@media (max-width:520px){.eq-grid,.why-g{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
-<!-- ═════════ NAV ═════════ -->
 <header class="nav" id="nav">
   <a href="#" class="logo" aria-label="Safe Cranes home">
     <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#FF5B1F"/><rect x="7" y="8" width="26" height="5" rx="1.5" fill="#0D0E10"/><rect x="18" y="13" width="4" height="6" fill="#0D0E10"/><path d="M20 19v6.5a5 5 0 1 1-5-5" fill="none" stroke="#0D0E10" stroke-width="4" stroke-linecap="round"/></svg>
-    <div><b>Safe Cranes</b><small>LIFTING &amp; LOADING</small></div>
+    <b>Safe Cranes</b>
   </a>
-  <nav class="nav-links">
-    <a href="#fleet">Fleet</a><a href="#products">Products</a><a href="#journey">Services</a><a href="#safety">Safety</a><a href="#quote">Contact</a>
-  </nav>
+  <nav class="nav-links"><a href="#products">Products</a><a href="#equipment">Equipment</a><a href="#why">Why us</a></nav>
   <div class="nav-r">
-    <div class="hotline"><span>24/7 LIFT DESK</span><b>+00 800 7233 5438</b></div>
-    <a href="#quote" class="btn btn-ink">Plan a lift <span class="ar"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M1 7h11M7.5 2.5 12 7l-4.5 4.5" stroke="#fff" stroke-width="1.6" fill="none"/></svg></span></a>
-    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mMenu"><svg width="18" height="12"><path d="M0 1h18M0 11h18" stroke="#fff" stroke-width="1.8"/></svg></button>
+    <a href="tel:+971559631024"><b>+971 55 963 1024</b></a>
+    <a href="#quote" class="btn btn-ink">Get a quote <span class="ar"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M1 7h11M7.5 2.5 12 7l-4.5 4.5" stroke="#fff" stroke-width="1.6" fill="none"/></svg></span></a>
   </div>
 </header>
 
-<nav class="m-menu" id="mMenu" aria-label="Mobile">
-  <a href="#fleet">Fleet</a><a href="#products">Products</a><a href="#journey">Services</a><a href="#safety">Safety</a><a href="#quote">Contact</a>
-  <a href="#quote" class="btn btn-sig">Plan a lift <span class="ar"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M1 7h11M7.5 2.5 12 7l-4.5 4.5" stroke="#fff" stroke-width="1.6" fill="none"/></svg></span></a>
-  <span class="mono">+00 800 7233 5438 · 24/7 lift desk</span>
-</nav>
-
-<!-- ═════════ HERO ═════════ -->
 <section class="hero" id="top">
-  <div class="hero-grid"></div>
-  <div class="grain"></div>
-
-  <h1 class="disp h-back" id="hBack">Heavy lifts.</h1>
-
-  <div class="h-load" id="hLoad">
+  <div>
+    <span class="mono tag">Lifting &amp; loading equipment</span>
+    <h1 class="disp">Buy gear that <em>lifts.</em></h1>
+    <p>Cranes, crane components and loaders. Ex-stock or made to order. Quote in 48 hours.</p>
+    <div class="btns">
+      <a href="#quote" class="btn btn-sig">Get a quote <span class="ar"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M1 7h11M7.5 2.5 12 7l-4.5 4.5" stroke="#fff" stroke-width="1.6" fill="none"/></svg></span></a>
+      <a href="#products" class="btn btn-ghost">Browse products</a>
+    </div>
+    <div class="trust">
+      <div><b>20<sup>+</sup></b><span>Product lines</span></div>
+      <div><b>500<sup>T</sup></b><span>Max capacity</span></div>
+      <div><b>24/7</b><span>Support</span></div>
+    </div>
+  </div>
+  <div class="h-load">
     <svg viewBox="0 0 900 740" aria-label="Safe Cranes branded shipping container suspended from a crane hook">
       <defs>
         <pattern id="hz" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="18" height="18" fill="#FFC21A"/><rect width="9" height="18" fill="#141414"/></pattern>
@@ -521,365 +273,16 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
         <g fill="#1d2024"><circle cx="144" cy="354" r="5"/><circle cx="648" cy="403" r="5"/><circle cx="292" cy="312" r="4"/><circle cx="798" cy="362" r="4"/></g>
       </g>
     </svg>
-    <div class="chip" style="left:2%;top:66%"><i></i>Gross 24,600 kg</div>
-    <div class="chip" style="right:-2%;top:36%"><i></i>SWL 50 t · Proof-tested 125%</div>
-  </div>
-
-  <div class="h-meta rv">
-    <span class="mono tag">Crane hire · Rigging · Heavy haul</span>
-    <p>Engineered lifts for loads from 5 to 500 tonnes — planned by engineers, run by certified crews, insured end to end.</p>
-    <div class="btns">
-      <a href="#quote" class="btn btn-sig">Get a lift plan <span class="ar"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M1 7h11M7.5 2.5 12 7l-4.5 4.5" stroke="#fff" stroke-width="1.6" fill="none"/></svg></span></a>
-      <a href="#fleet" class="btn btn-ghost">Explore the fleet</a>
-    </div>
-  </div>
-
-  <div class="h-stats rv">
-    <div class="h-stat"><b>500<sup>T</sup></b><span>Max single<br>lift capacity</span></div>
-    <div class="h-stat"><b>140<sup>+</sup></b><span>Cranes &amp; loaders<br>in our fleet</span></div>
-    <div class="h-stat" style="border-bottom:1px solid var(--line)"><b>24/7</b><span>Breakdown &amp;<br>emergency lifts</span></div>
-  </div>
-
-  <div class="badge" aria-hidden="true">
-    <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text style="font:600 9.6px 'JetBrains Mono',monospace;letter-spacing:3.2px" fill="#0D0E10"><textPath href="#circ">CERTIFIED LIFTS · ZERO HARM · SINCE 2006 ·</textPath></text></svg>
-    <div class="core"><svg width="18" height="22" viewBox="0 0 18 22"><path d="M9 0v14M3 9l6 6 6-6" stroke="#fff" stroke-width="2.2" fill="none"/></svg></div>
-  </div>
-
-  <h2 class="disp h-front" id="hFront">Zero <em>risk.</em></h2>
-</section>
-
-<!-- ═════════ TICKER ═════════ -->
-<div class="ticker" aria-hidden="true">
-  <div class="ticker-in">
-    <span>Mobile cranes 25–500 t</span><span>Crawler cranes</span><span>Pick &amp; carry</span><span>Reach stackers</span><span>Forklifts to 16 t</span><span>Low-bed heavy haul</span><span>Rigging &amp; lift engineering</span><span>Port &amp; marine lifts</span>
-    <span>Mobile cranes 25–500 t</span><span>Crawler cranes</span><span>Pick &amp; carry</span><span>Reach stackers</span><span>Forklifts to 16 t</span><span>Low-bed heavy haul</span><span>Rigging &amp; lift engineering</span><span>Port &amp; marine lifts</span>
-  </div>
-</div>
-
-<!-- ═════════ INTRO ═════════ -->
-<section class="sec" id="about">
-  <div class="sec-head"><span class="mono tag">(01) Who we are</span><span class="mono">Safe Cranes — Est. 2006</span></div>
-  <div class="intro">
-    <div class="intro-l">
-      <div class="intro-thumb rv"><img src="https://images.unsplash.com/photo-1776062157210-c777e94aacd4?w=900&q=80&auto=format&fit=crop" alt="Crane hook hanging from cables against a cloudy sky" loading="lazy"></div>
-      <span class="mono" style="color:#6b6f75;max-width:260px;line-height:1.7">Lift planning · Crane hire · Rigging crews · Heavy transport · Port handling</span>
-    </div>
-    <p class="intro-txt" id="introTxt">We don't just rent cranes. We engineer every lift — survey, plan, rig, execute — so the only thing that moves is the load. One accountable team from the first site visit to the final sign-off. Heavy, handled.</p>
-  </div>
-  <div class="stats">
-    <div class="stat rv"><b data-count="500">0</b><p>Tonnes — our heaviest single-crane lift capacity.</p></div>
-    <div class="stat rv"><b><span data-count="140">0</span><small>+</small></b><p>Cranes, loaders and haulage units on call.</p></div>
-    <div class="stat rv"><b><span data-count="2400">0</span><small>D</small></b><p>Days without a lost-time incident.</p></div>
-    <div class="stat rv"><b><span data-count="98.9" data-dec="1">0</span><small>%</small></b><p>Of mobilisations on site within the agreed window.</p></div>
   </div>
 </section>
 
-<!-- ═════════ JOURNEY ═════════ -->
-<section class="journey" id="journey" aria-label="From hook to harbour: how a Safe Cranes lift moves">
-  <div class="j-stage" id="jStage">
-    <div class="j-sky"></div><div class="j-sea" id="jSea"></div><div class="j-dusk" id="jDusk"></div>
-
-    <svg id="jsvg" preserveAspectRatio="none" viewBox="0 0 1600 900" aria-hidden="true">
-      <defs>
-        <pattern id="haz" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#FFC21A"/><rect width="7" height="14" fill="#141414"/></pattern>
-        <pattern id="corr" width="9" height="10" patternUnits="userSpaceOnUse"><rect width="3" height="10" fill="#fff" opacity=".16"/><rect x="5" width="3" height="10" fill="#000" opacity=".2"/></pattern>
-        <linearGradient id="cshade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".26"/></linearGradient>
-        <linearGradient id="boomG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF8552"/><stop offset=".45" stop-color="#FF5B1F"/><stop offset="1" stop-color="#C9410D"/></linearGradient>
-        <linearGradient id="boomG2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF946A"/><stop offset=".5" stop-color="#FF6A31"/><stop offset="1" stop-color="#D24811"/></linearGradient>
-        <linearGradient id="orG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF7440"/><stop offset="1" stop-color="#E24C13"/></linearGradient>
-        <linearGradient id="inkG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34383e"/><stop offset=".5" stop-color="#1d2024"/><stop offset="1" stop-color="#121315"/></linearGradient>
-        <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9fb4c6"/><stop offset=".5" stop-color="#4d6072"/><stop offset="1" stop-color="#1f2a35"/></linearGradient>
-        <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1f2f3"/><stop offset=".45" stop-color="#9ea4ab"/><stop offset=".55" stop-color="#70767d"/><stop offset="1" stop-color="#c9cdd1"/></linearGradient>
-        <radialGradient id="rim"><stop offset="0" stop-color="#d8dbde"/><stop offset=".7" stop-color="#9ba1a8"/><stop offset="1" stop-color="#5e646b"/></radialGradient>
-        <linearGradient id="seaG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#506a80"/><stop offset=".25" stop-color="#34495c"/><stop offset="1" stop-color="#16212b"/></linearGradient>
-        <linearGradient id="hullG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a4a"/><stop offset="1" stop-color="#16202a"/></linearGradient>
-        <linearGradient id="whiteG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFAF8"/><stop offset="1" stop-color="#D9D6D0"/></linearGradient>
-        <linearGradient id="roadG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#202226"/><stop offset=".25" stop-color="#16181B"/><stop offset="1" stop-color="#0D0E10"/></linearGradient>
-
-        <filter id="tOr" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0.365 0.716 0.139 0 0  0.130 0.256 0.050 0 0  0.044 0.087 0.017 0 0  0 0 0 1 0"/></filter>
-        <filter id="tInk" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0.068 0.133 0.026 0 0  0.075 0.146 0.028 0 0  0.083 0.163 0.032 0 0  0 0 0 1 0"/></filter>
-        <filter id="tSteel" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0.138 0.270 0.053 0 0  0.179 0.351 0.068 0 0  0.215 0.423 0.082 0 0  0 0 0 1 0"/></filter>
-        <filter id="tSand" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0.264 0.518 0.101 0 0  0.240 0.472 0.092 0 0  0.205 0.402 0.078 0 0  0 0 0 1 0"/></filter>
-
-        <symbol id="wheel" viewBox="-32 -32 64 64">
-          <circle r="32" fill="#0c0d0f"/><circle r="29" fill="#17191c"/>
-          <circle r="27" fill="none" stroke="#26292d" stroke-width="2" stroke-dasharray="3 3"/>
-          <circle r="18" fill="url(#rim)"/><circle r="18" fill="none" stroke="#3d4248" stroke-width="1.5"/>
-          <g fill="#4a4f56"><rect x="-2" y="-16" width="4" height="7" rx="1"/><rect x="-2" y="9" width="4" height="7" rx="1"/><rect x="-16" y="-2" width="7" height="4" rx="1"/><rect x="9" y="-2" width="7" height="4" rx="1"/></g>
-          <g fill="#2a2d31"><circle cx="0" cy="-9" r="1.8"/><circle cx="7.8" cy="-4.5" r="1.8"/><circle cx="7.8" cy="4.5" r="1.8"/><circle cx="0" cy="9" r="1.8"/><circle cx="-7.8" cy="4.5" r="1.8"/><circle cx="-7.8" cy="-4.5" r="1.8"/></g>
-          <circle r="5" fill="#2a2d31"/><circle r="2" fill="#9ea4ab"/>
-        </symbol>
-
-        <symbol id="c20" viewBox="0 0 220 95">
-          <rect class="cb" width="220" height="95"/>
-          <rect x="5" y="7" width="210" height="80" fill="url(#corr)"/>
-          <rect width="220" height="7" fill="#000" opacity=".2"/><rect y="87" width="220" height="8" fill="#000" opacity=".32"/>
-          <rect width="6" height="95" fill="#000" opacity=".18"/><rect x="214" width="6" height="95" fill="#000" opacity=".18"/>
-          <g fill="#222"><rect width="9" height="8"/><rect x="211" width="9" height="8"/><rect y="87" width="9" height="8"/><rect x="211" y="87" width="9" height="8"/></g>
-          <rect width="220" height="95" fill="url(#cshade)"/>
-        </symbol>
-
-        <symbol id="cBrand" viewBox="0 0 220 95">
-          <rect width="220" height="95" fill="#FF5B1F"/>
-          <rect x="5" y="7" width="210" height="80" fill="url(#corr)"/>
-          <rect width="220" height="7" fill="#C9410D"/><rect y="87" width="220" height="8" fill="#A9370B"/>
-          <rect width="6" height="95" fill="#D9450F"/><rect x="214" width="6" height="95" fill="#D9450F"/>
-          <g fill="#222"><rect width="9" height="8"/><rect x="211" width="9" height="8"/><rect y="87" width="9" height="8"/><rect x="211" y="87" width="9" height="8"/></g>
-          <text x="16" y="58" fill="#fff" textLength="140" lengthAdjust="spacingAndGlyphs" style="font-family:Archivo,'Arial Narrow',sans-serif;font-stretch:62%;font-weight:800;font-size:38px">SAFE CRANES</text>
-          <text x="17" y="72" fill="#fff" opacity=".85" style="font:500 6px 'JetBrains Mono',monospace;letter-spacing:1.6px">LIFTING &amp; LOADING EQUIPMENT</text>
-          <text x="204" y="20" text-anchor="end" fill="#fff" opacity=".85" style="font:600 6.5px 'JetBrains Mono',monospace">SFCU 204518 2</text>
-          <g transform="translate(180 54)"><rect width="22" height="22" rx="4" fill="#fff"/><rect x="4" y="4.5" width="14" height="3" fill="#FF5B1F"/><rect x="10" y="7" width="2.4" height="4" fill="#FF5B1F"/><path d="M11.2 11v3.6a2.7 2.7 0 1 1-2.7-2.7" fill="none" stroke="#FF5B1F" stroke-width="2.4" stroke-linecap="round"/></g>
-          <rect width="220" height="95" fill="url(#cshade)"/>
-        </symbol>
-      </defs>
-      <style>.cb{fill:var(--c,#888)}</style>
-
-      <g id="bgFar"></g>
-      <g id="bgMid"></g>
-
-      <!-- SHIP (behind water) -->
-      <g id="ship">
-        <g id="shipBody">
-          <image href="assets/ship.png" x="0" y="-214.2" width="3563.0" height="1006.2"/>
-          <text x="1820" y="769" fill="#F4F2EE" opacity=".92" textLength="752" lengthAdjust="spacingAndGlyphs" style="font-family:Archivo,'Arial Narrow',sans-serif;font-stretch:62%;font-weight:800;font-size:150px">SAFE CRANES</text>
-          <text x="210" y="710" fill="#fff" opacity=".85" style="font:600 21px 'JetBrains Mono',monospace;letter-spacing:3px">SC MERIDIAN</text>
-          <g id="shipStacks"></g>
-        </g>
-      </g>
-
-      <!-- WATER -->
-      <g id="water">
-        <rect x="4700" y="788" width="20000" height="1400" fill="url(#seaG)"/>
-        <g id="waves" stroke="#fff" fill="none"></g>
-      </g>
-
-      <!-- GROUND -->
-      <g id="ground">
-        <rect x="-6000" y="760" width="10700" height="1400" fill="url(#roadG)"/>
-        <rect x="-6000" y="756" width="10700" height="5" fill="#2c2f34"/>
-        <line x1="-6000" y1="822" x2="4560" y2="822" stroke="#fff" stroke-opacity=".28" stroke-width="3" stroke-dasharray="46 34"/>
-        <line x1="-6000" y1="772" x2="4560" y2="772" stroke="#FFC21A" stroke-opacity=".5" stroke-width="2"/>
-        <rect x="3880" y="760" width="820" height="40" fill="#24272b"/>
-        <rect x="4560" y="760" width="140" height="10" fill="url(#haz)" opacity=".85"/>
-        <g fill="#0b0c0d"><rect x="4692" y="776" width="16" height="46" rx="3"/><rect x="4692" y="840" width="16" height="46" rx="3"/></g>
-        <!-- bollard -->
-        <rect x="4640" y="738" width="20" height="22" rx="4" fill="#1b1d20"/><rect x="4636" y="734" width="28" height="8" rx="4" fill="#26292d"/>
-      </g>
-
-      <!-- YARD STACK -->
-      <g id="yard">
-        <image href="assets/container.png" x="664.6" y="665" width="470.8" height="95" filter="url(#tInk)"/>
-        <use href="#c20" x="-420" y="665" width="220" height="95" style="--c:#C9B79C"/>
-        <use href="#c20" x="-420" y="570" width="220" height="95" style="--c:#ECEAE5"/>
-        <use href="#c20" x="-196" y="665" width="220" height="95" style="--c:#16181B"/>
-      </g>
-
-      <!-- STS (ship-to-shore) CRANE -->
-      <g id="sts">
-        <g stroke="#2a2d31" stroke-width="5" fill="none">
-          <line x1="4300" y1="-330" x2="3860" y2="-118"/>
-          <line x1="4300" y1="-330" x2="5150" y2="-118"/>
-          <line x1="4300" y1="-330" x2="5970" y2="-118"/>
-        </g>
-        <polygon points="4250,-336 4350,-336 4560,-118 4040,-118" fill="none" stroke="#1D2024" stroke-width="16" stroke-linejoin="round"/>
-        <!-- legs -->
-        <rect x="4026" y="-90" width="28" height="830" fill="url(#inkG)"/>
-        <rect x="4546" y="-90" width="28" height="830" fill="url(#inkG)"/>
-        <line x1="4054" y1="-50" x2="4250" y2="-90" stroke="#1D2024" stroke-width="10"/>
-        <line x1="4546" y1="-50" x2="4350" y2="-90" stroke="#1D2024" stroke-width="10"/>
-        <g fill="#1D2024"><rect x="4000" y="728" width="80" height="18" rx="3"/><rect x="4520" y="728" width="80" height="18" rx="3"/></g>
-        <g fill="#0b0c0d"><circle cx="4014" cy="750" r="9"/><circle cx="4040" cy="750" r="9"/><circle cx="4066" cy="750" r="9"/><circle cx="4534" cy="750" r="9"/><circle cx="4560" cy="750" r="9"/><circle cx="4586" cy="750" r="9"/></g>
-        <rect x="4000" y="720" width="80" height="8" fill="url(#haz)"/><rect x="4520" y="720" width="80" height="8" fill="url(#haz)"/>
-        <!-- girder -->
-        <rect x="3850" y="-122" width="2130" height="34" fill="url(#inkG)"/>
-        <rect x="3850" y="-122" width="2130" height="5" fill="#FF5B1F"/>
-        <g stroke="#3a3e44" stroke-width="2"><path d="M3900 -88 l40 -30 l40 30 l40 -30 l40 30 l40 -30 l40 30 l40 -30 l40 30" fill="none"/></g>
-        <!-- machinery house -->
-        <rect x="4110" y="-168" width="300" height="46" rx="3" fill="url(#whiteG)"/>
-        <rect x="4110" y="-168" width="300" height="8" fill="#FF5B1F"/>
-        <text x="4130" y="-132" fill="#1D2024" textLength="160" lengthAdjust="spacingAndGlyphs" style="font-family:Archivo,'Arial Narrow',sans-serif;font-stretch:62%;font-weight:800;font-size:24px">SAFE CRANES · STS 07</text>
-        <circle cx="5976" cy="-124" r="5" fill="#FF5B1F"/>
-        <!-- operator cab -->
-        <g id="stsCab"></g>
-      </g>
-
-      <!-- MOBILE CRANE (static carrier + superstructure) -->
-      <g id="crane">
-        <!-- outriggers -->
-        <rect x="22" y="666" width="96" height="16" fill="#1D2024"/><rect x="36" y="682" width="16" height="70" fill="url(#chrome)"/><rect x="20" y="750" width="48" height="10" rx="2" fill="#2a2d31"/>
-        <rect x="560" y="666" width="96" height="16" fill="#1D2024"/><rect x="626" y="682" width="16" height="70" fill="url(#chrome)"/><rect x="610" y="750" width="48" height="10" rx="2" fill="#2a2d31"/>
-        <!-- carrier -->
-        <rect x="60" y="646" width="520" height="12" fill="#1D2024"/>
-        <path d="M60 656 H580 V706 H60 Z" fill="url(#orG)"/>
-        <rect x="60" y="696" width="520" height="10" fill="#C9410D"/>
-        <rect x="60" y="656" width="14" height="50" fill="url(#haz)"/>
-        <g fill="#0f1012"><circle cx="122" cy="722" r="40"/><circle cx="196" cy="722" r="40"/><circle cx="330" cy="722" r="40"/><circle cx="404" cy="722" r="40"/><circle cx="478" cy="722" r="40"/></g>
-        <rect x="60" y="706" width="520" height="8" fill="#0f1012"/>
-        <!-- driver cab -->
-        <path d="M578 706 V612 Q578 600 590 600 H626 Q634 600 637 608 L652 652 V706 Z" fill="url(#orG)"/>
-        <path d="M590 612 H624 L638 650 H590 Z" fill="url(#glass)"/>
-        <rect x="644" y="666" width="10" height="10" fill="#ffe9b0"/>
-        <rect x="578" y="690" width="76" height="16" fill="#1D2024"/>
-        <!-- superstructure -->
-        <rect x="246" y="634" width="160" height="14" rx="3" fill="#2a2d31"/>
-        <rect x="200" y="592" width="250" height="44" fill="url(#orG)"/>
-        <rect x="200" y="626" width="250" height="10" fill="#C9410D"/>
-        <rect x="140" y="556" width="110" height="78" rx="4" fill="url(#inkG)"/>
-        <rect x="140" y="614" width="110" height="12" fill="url(#haz)"/>
-        <text x="152" y="590" fill="#fff" opacity=".7" style="font:600 10px 'JetBrains Mono',monospace;letter-spacing:1px">CW 92T</text>
-        <path d="M432 636 V566 Q432 556 442 556 H476 Q484 556 487 563 L500 594 V636 Z" fill="url(#inkG)"/>
-        <path d="M442 566 H474 L486 594 H442 Z" fill="url(#glass)"/>
-        <polygon points="326,600 342,560 380,560 396,600" fill="#2a2d31"/>
-      </g>
-      <g id="cyl">
-        <line id="cylRod" stroke="url(#chrome)" stroke-width="10" stroke-linecap="round"/>
-        <line id="cylBar" stroke="#1D2024" stroke-width="22" stroke-linecap="round"/>
-      </g>
-      <g id="boom">
-        <rect id="bFly" y="-15" width="480" height="30" fill="url(#boomG2)"/>
-        <rect id="bMid" y="-20" width="450" height="40" fill="url(#boomG2)"/>
-        <rect id="bMidCap" y="-20" width="10" height="40" fill="#C9410D"/>
-        <polygon points="-74,-27 470,-23 470,23 -74,27" fill="url(#boomG)"/>
-        <rect x="462" y="-23" width="8" height="46" fill="#B73A0C"/>
-        <line x1="-60" y1="-24" x2="462" y2="-21" stroke="#FF9E77" stroke-width="2"/>
-        <text x="40" y="9" fill="#fff" textLength="104" lengthAdjust="spacingAndGlyphs" style="font-family:Archivo,'Arial Narrow',sans-serif;font-stretch:62%;font-weight:800;font-size:26px">SAFE CRANES</text>
-        <text x="250" y="6" fill="#fff" opacity=".8" style="font:600 10px 'JetBrains Mono',monospace;letter-spacing:1px">SC-250 AT · 250T</text>
-        <circle cx="0" cy="0" r="10" fill="url(#rim)" stroke="#1D2024" stroke-width="3"/>
-        <g id="bHead">
-          <polygon points="-34,-18 8,-18 24,0 8,18 -34,18" fill="#1D2024"/>
-          <circle cx="8" cy="0" r="14" fill="#2a2d31" stroke="#5b6067" stroke-width="3"/>
-          <circle cx="8" cy="0" r="3" fill="#9ea4ab"/>
-          <circle cx="18" cy="-18" r="4" fill="#FF3B1F"/>
-        </g>
-      </g>
-
-      <!-- TRUCK (real render, wheels rotate separately) -->
-      <g id="truck">
-        <ellipse cx="300" cy="134" rx="300" ry="6" fill="#000" opacity=".35"/>
-        <image href="assets/truck.png" x="0" y="0" width="602.4" height="134.7"/>
-        <g class="wh" data-x="112.2" data-y="117.4"><image href="assets/wheel0.png" x="-16.2" y="-16.2" width="32.4" height="32.4"/></g>
-        <g class="wh" data-x="160.2" data-y="117.4"><image href="assets/wheel1.png" x="-16.2" y="-16.2" width="32.4" height="32.4"/></g>
-        <g class="wh" data-x="205.1" data-y="117.4"><image href="assets/wheel2.png" x="-16.2" y="-16.2" width="32.4" height="32.4"/></g>
-        <g class="wh" data-x="408.2" data-y="117.4"><image href="assets/wheel3.png" x="-16.2" y="-16.2" width="32.4" height="32.4"/></g>
-        <g class="wh" data-x="547.0" data-y="115.4"><image href="assets/wheel4.png" x="-17.7" y="-17.7" width="35.5" height="35.5"/></g>
-      </g>
-
-      <!-- crane wheels (static, on outriggers) -->
-      <g id="craneWheels">
-        <use href="#wheel" x="88" y="688" width="68" height="68"/><use href="#wheel" x="162" y="688" width="68" height="68"/><use href="#wheel" x="296" y="688" width="68" height="68"/><use href="#wheel" x="370" y="688" width="68" height="68"/><use href="#wheel" x="444" y="688" width="68" height="68"/><use href="#wheel" x="584" y="688" width="68" height="68"/>
-      </g>
-
-      <!-- MOVING CONTAINER -->
-      <g id="mover">
-        <image href="assets/container.png" width="470.8" height="95" filter="url(#tOr)"/>
-        <text x="24" y="58" fill="#fff" textLength="176" lengthAdjust="spacingAndGlyphs" style="font-family:Archivo,'Arial Narrow',sans-serif;font-stretch:62%;font-weight:800;font-size:40px">SAFE CRANES</text>
-        <text x="25" y="72" fill="#fff" opacity=".85" style="font:500 6px 'JetBrains Mono',monospace;letter-spacing:1.8px">LIFTING &amp; LOADING EQUIPMENT</text>
-        <text x="446" y="20" text-anchor="end" fill="#fff" opacity=".85" style="font:600 6.5px 'JetBrains Mono',monospace">SFCU 204518 2</text>
-        <g transform="translate(420 52)"><rect width="24" height="24" rx="4" fill="#fff"/><rect x="4.5" y="5" width="15" height="3.2" fill="#FF5B1F"/><rect x="10.8" y="8" width="2.6" height="4" fill="#FF5B1F"/><path d="M12.1 12v4a2.9 2.9 0 1 1-2.9-2.9" fill="none" stroke="#FF5B1F" stroke-width="2.6" stroke-linecap="round"/></g>
-      </g>
-
-      <!-- CRANE HOOK LOAD -->
-      <g id="load">
-        <line id="rope1" x1="-3" y1="12" x2="-3" y2="100" stroke="#1d2024" stroke-width="2.2"/>
-        <line id="rope2" x1="3" y1="12" x2="3" y2="100" stroke="#1d2024" stroke-width="2.2"/>
-        <g id="slings" stroke="#2c2f33" stroke-width="2.6" stroke-linecap="round" opacity="0">
-          <line id="sl1"/><line id="sl2"/>
-        </g>
-        <g id="hblock">
-          <rect x="-22" y="0" width="44" height="50" rx="6" fill="url(#haz)" stroke="#111" stroke-width="1.6"/>
-          <rect x="-26" y="6" width="6" height="38" rx="2" fill="#1d2024"/><rect x="20" y="6" width="6" height="38" rx="2" fill="#1d2024"/>
-          <circle cy="14" r="8" fill="#1d2024" stroke="#3a3e44" stroke-width="2"/>
-          <rect x="-13" y="28" width="26" height="12" rx="2" fill="#111"/>
-          <text y="37.5" text-anchor="middle" fill="#FFC21A" style="font:600 8px 'JetBrains Mono',monospace">25T</text>
-          <rect x="-5" y="50" width="10" height="9" fill="#5b6067"/>
-          <path d="M0 59v7a9 9 0 1 1-9 9" fill="none" stroke="#1d2024" stroke-width="6" stroke-linecap="round"/>
-        </g>
-      </g>
-
-      <!-- STS TROLLEY + SPREADER -->
-      <g id="trolley">
-        <g id="tCables" stroke="#1d2024" stroke-width="2.2"><line id="tc1"/><line id="tc2"/><line id="tc3"/><line id="tc4"/></g>
-        <rect id="tBody" y="-92" width="110" height="34" rx="3" fill="url(#inkG)"/>
-        <g id="spreader">
-          <image href="assets/spreader.png" x="-234.6" y="0" width="469.3" height="67.9"/>
-        </g>
-      </g>
-    </svg>
-
-
-    <div class="j-aerial" id="jAerial">
-      <div class="a-layer a-sea" id="aSea"><img src="https://images.unsplash.com/photo-1649872136245-6070c1a71349?w=2400&q=80&auto=format&fit=crop" alt="Container ship seen from directly above"></div>
-      <div class="a-layer a-air" id="aAir"><img src="https://images.unsplash.com/photo-1788244068846-c385450f9400?w=2400&q=80&auto=format&fit=crop" alt="Clouds over a deep blue ocean seen from above"></div>
-      <div class="a-pshadow" id="aPShadow"></div>
-      <div class="a-plane" id="aPlane"><img src="assets/plane.png" alt="Airliner seen from directly above"></div>
-    </div>
-    <div class="j-clouds" id="jClouds"></div>
-    <div class="j-fog" id="jFog"></div>
-    <div class="j-veil" id="jVeil"></div>
-
-    <div class="j-ui">
-      <div class="j-top">
-        <div class="j-steps">
-          <div class="j-step on" data-i="0"><div class="num"><b>01</b>LIFT — Crane hire</div><h3 class="disp">Precision<br>lifting.</h3><p>All-terrain and crawler cranes from 25 to 500 t, rigged by certified crews and run to an engineered lift plan.</p></div>
-          <div class="j-step" data-i="1"><div class="num"><b>02</b>LOAD — Rigging</div><h3 class="disp">Loaded to the<br>millimetre.</h3><p>Spreaders, slings and live load-cells. Every pick weighed, every landing controlled — no guesswork, no drama.</p></div>
-          <div class="j-step" data-i="2"><div class="num"><b>03</b>HAUL — Transport</div><h3 class="disp">Door-to-dock<br>heavy haul.</h3><p>Low-beds, modular trailers, permits and escort vehicles for over-dimensional cargo on any route.</p></div>
-          <div class="j-step" data-i="3"><div class="num"><b>04</b>PORT — Quay &amp; marine</div><h3 class="disp">Quay to<br>vessel.</h3><p>Ship-to-shore handling, quayside lifts and project cargo loading — coordinated with the port, on schedule.</p></div>
-          <div class="j-step" data-i="4"><div class="num"><b>05</b>SEA — Ocean freight</div><h3 class="disp">Across any<br>ocean.</h3><p>Vessel bookings, lashing surveys and marine warranty for out-of-gauge and project cargo — secured for the voyage.</p></div>
-          <div class="j-step" data-i="5"><div class="num"><b>06</b>AIR — Critical cargo</div><h3 class="disp">When hours<br>matter.</h3><p>Air-freight and charter coordination for urgent spares and critical components, door to door.</p></div>
-        </div>
-        <div class="hud" id="hud">
-          <div class="hud-h"><span id="hudStage">STAGE 01/06</span><span class="live">LIVE</span></div>
-          <div class="hud-row"><span id="l1">Load</span><b id="v1">0.0</b></div>
-          <div class="hud-row"><span id="l2">Hook height</span><b id="v2">0.0</b></div>
-          <div class="hud-row"><span id="l3">Radius</span><b id="v3">0.0</b></div>
-          <div class="hud-row"><span id="l4">Boom angle</span><b id="v4">0°</b></div>
-          <div class="hud-bar"><i id="hudBar"></i></div>
-        </div>
-      </div>
-      <div class="j-prog" id="jProg"><div class="on">01 LIFT<i></i></div><div>02 LOAD<i></i></div><div>03 HAUL<i></i></div><div>04 PORT<i></i></div><div>05 SEA<i></i></div><div>06 AIR<i></i></div></div>
-      <div class="j-hint">KEEP SCROLLING <i></i></div>
-    </div>
-
-    <div class="j-end" id="jEnd">
-      <span class="mono tag">One partner · Hook to harbour</span>
-      <h2 class="disp" style="margin-top:22px"><span>Lifted. Loaded.</span><span>Delivered.</span></h2>
-      <p>Cranes, rigging, haulage and port handling under one roof — and one accountable team.</p>
-      <a href="#quote" class="btn btn-ink">Plan your lift <span class="ar"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M1 7h11M7.5 2.5 12 7l-4.5 4.5" stroke="#fff" stroke-width="1.6" fill="none"/></svg></span></a>
-    </div>
-  </div>
-</section>
-
-<!-- ═════════ FLEET ═════════ -->
-<section class="sec fleet" id="fleet">
-  <div class="sec-head"><span class="mono tag">(02) The fleet</span><span class="mono">140+ units · Serviced in-house</span></div>
-  <div class="fleet-top">
-    <h2 class="disp h2 rv">Built for the<br><em>heaviest</em> days.</h2>
-    <div class="rv">
-      <p>Late-model cranes and loaders, maintained by our own workshop and third-party inspected every year. Pick a machine — or tell us the load and we'll pick it for you.</p>
-      <div class="filters" id="filters">
-        <button class="on" data-f="all">All</button><button data-f="mobile">Mobile cranes</button><button data-f="crawler">Crawlers</button><button data-f="handling">Loading</button><button data-f="haul">Heavy haul</button>
-      </div>
-    </div>
-  </div>
-  <div class="f-track" id="fTrack"></div>
-  <div class="f-foot">
-    <span class="mono" style="color:#6b6f75">Drag or use arrows · All capacities are max SWL</span>
-    <div class="f-nav"><button id="fPrev" aria-label="Previous"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M15 8H2M7 3 2 8l5 5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></button><button id="fNext" aria-label="Next"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M1 8h13M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></button></div>
-  </div>
-</section>
-
-<!-- ═════════ PRODUCTS ═════════ -->
 <section class="sec prod" id="products">
-  <div class="sec-head"><span class="mono tag">(03) Components &amp; spares</span><span class="mono">20 product lines · Ex-stock &amp; made to order</span></div>
-  <div class="fleet-top">
-    <h2 class="disp h2 rv">Every part<br>the lift <em>needs.</em></h2>
-    <div class="rv">
-      <p>Brakes, limit switches, controls, busbars and cable — the crane components we supply, fit and service. Tap any part for specs.</p>
-      <div class="filters" id="pFilters"><button class="on" data-p="all">All<span class="n">20</span></button><button data-p="eot">EOT crane components<span class="n">10</span></button><button data-p="power">Power distribution<span class="n">06</span></button><button data-p="cable">Cables<span class="n">02</span></button><button data-p="safety">Safety<span class="n">01</span></button><button data-p="auto">Automation<span class="n">01</span></button></div>
-    </div>
+  <div class="sec-head">
+    <h2 class="disp h2">Crane <em>components.</em></h2>
+    <div class="filters" id="pFilters"><button class="on" data-p="all">All</button><button data-p="eot">EOT parts</button><button data-p="power">Power</button><button data-p="cable">Cables</button><button data-p="safety">Safety</button><button data-p="auto">Automation</button></div>
   </div>
   <div class="p-grid" id="pGrid"></div>
-  <div class="p-more"><button class="btn btn-ghost" id="pMore">Show all 20 products</button></div>
+  <div class="p-more"><button class="btn btn-ghost" id="pMore">Show all products</button></div>
 </section>
 
 <div class="p-dlg" id="pDlg" role="dialog" aria-modal="true" aria-labelledby="pdName">
@@ -892,509 +295,137 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       <h3 id="pdName"></h3>
       <p id="pdDesc"></p>
       <dl class="p-spec" id="pdSpec"></dl>
-      <div class="p-hi" id="pdHi"></div>
-      <a href="#quote" class="btn btn-ink" data-close>Request a quote <span class="ar"><svg width="12" height="12" viewBox="0 0 14 14"><path d="M1 7h11M7.5 2.5 12 7l-4.5 4.5" stroke="#fff" stroke-width="1.6" fill="none"/></svg></span></a>
+      <a href="#quote" class="btn btn-ink" id="pdQuote" data-close>Get a quote <span class="ar"><svg width="12" height="12" viewBox="0 0 14 14"><path d="M1 7h11M7.5 2.5 12 7l-4.5 4.5" stroke="#fff" stroke-width="1.6" fill="none"/></svg></span></a>
     </div>
   </div>
 </div>
 
-<!-- ═════════ SAFETY ═════════ -->
-<div class="haz-bar"></div>
-<section class="sec safety" id="safety">
-  <div class="sec-head"><span class="mono tag">(04) Safety is the brand</span><span class="mono">It's in the name</span></div>
-  <div class="saf-grid">
-    <div class="zero">
-      <div class="big rv">0</div>
-      <h3 class="disp rv">Lost-time incidents.<br>2,400+ days running.</h3>
-      <p class="rv">Every Safe Cranes lift starts with an engineered plan and ends with a signed-off handover. In between: certified people, inspected equipment and live monitoring that stops a lift before it becomes a risk.</p>
-    </div>
-    <div class="saf-r">
-      <div class="saf-img rv">
-        <img src="https://images.unsplash.com/photo-1659579740355-9fd915e0a9aa?w=1400&q=80&auto=format&fit=crop" alt="Red lattice crane against a bright cloudy sky" loading="lazy">
-        <div class="ov"></div>
-        <div class="cap"><b>Plan. Rig.<br>Lift. Sign-off.</b><span class="mono">SC SAFETY SYSTEM™</span></div>
-      </div>
-      <div class="proto rv">
-        <div><span class="n">01 / PLAN</span><h5>Engineered lift plans</h5><p>CAD lift studies, ground-bearing checks and method statements for every critical lift.</p></div>
-        <div><span class="n">02 / PEOPLE</span><h5>Certified crews</h5><p>Licensed operators, riggers and lift supervisors — trained and re-assessed every year.</p></div>
-        <div><span class="n">03 / KIT</span><h5>Inspected equipment</h5><p>Third-party thorough examinations and proof-load tests, logged against every serial.</p></div>
-        <div><span class="n">04 / LIVE</span><h5>Real-time monitoring</h5><p>Load-moment indicators, anemometers and telematics on every crane, every shift.</p></div>
-      </div>
-    </div>
+<section class="sec" id="equipment">
+  <div class="sec-head">
+    <h2 class="disp h2">Cranes &amp; <em>loaders.</em></h2>
+    <span class="mono">Capacity = max SWL</span>
   </div>
-  <div class="certs">
-    <span>ISO 9001</span><span>ISO 45001</span><span>ISO 14001</span><span>Lifting association member</span><span>3rd-party inspected</span><span>Fully insured lifts</span>
+  <div class="eq-grid" id="eqGrid"></div>
+</section>
+
+<div class="haz-bar"></div>
+<section class="sec why" id="why">
+  <h2 class="disp h2">Why <em>Safe Cranes.</em></h2>
+  <div class="why-g">
+    <div><span class="n">01</span><h5>Certified &amp; tested</h5><p>ISO 9001. Every unit proof-tested.</p></div>
+    <div><span class="n">02</span><h5>Ex-stock or custom</h5><p>Standard parts ship fast. The rest, made to drawing.</p></div>
+    <div><span class="n">03</span><h5>Fixed quotes</h5><p>No surprises. Price agreed up front.</p></div>
+    <div><span class="n">04</span><h5>24/7 support</h5><p>Spares, service and breakdown help.</p></div>
   </div>
 </section>
 <div class="haz-bar"></div>
 
-<!-- ═════════ CTA ═════════ -->
 <section class="sec cta" id="quote">
   <div class="cta-grid">
     <div>
-      <span class="mono tag" style="--sig:#0D0E10">(05) Start a lift</span>
-      <h2 class="disp" style="margin-top:26px"><span>Got something</span><span>heavy?</span></h2>
-      <p class="lede">Tell us what you're lifting. An engineer will come back with a crane recommendation and a fixed quote — usually within 48 hours.</p>
+      <h2 class="disp"><span>Get your</span><span>quote.</span></h2>
+      <p class="lede">Tell us what you need. We reply within 48 hours.</p>
     </div>
     <form class="form" id="form">
-      <div class="fh"><span class="mono" style="opacity:.6">Lift request</span><span class="mono" style="color:var(--sig)">● Engineer on duty</span></div>
-      <div class="fl full"><label>What are we lifting?</label>
-        <div class="seg" id="seg"><button type="button" class="on">Machinery</button><button type="button">Steel / precast</button><button type="button">Containers</button><button type="button">Plant &amp; modules</button><button type="button">Other</button></div>
-      </div>
       <div class="fg">
-        <div class="fl"><label>Approx. weight (t)</label><input type="text" placeholder="e.g. 24"></div>
-        <div class="fl"><label>Lift height (m)</label><input type="text" placeholder="e.g. 18"></div>
-        <div class="fl"><label>Site location</label><input type="text" placeholder="City / site"></div>
-        <div class="fl"><label>Preferred date</label><input type="text" placeholder="DD / MM / YYYY"></div>
-        <div class="fl"><label>Your name</label><input type="text" placeholder="Full name"></div>
-        <div class="fl"><label>Phone or email</label><input type="text" placeholder="How do we reach you?"></div>
+        <div class="fl full"><label>I need</label><select id="fItem"><option>Crane components</option><option>Mobile crane</option><option>Crawler crane</option><option>Loader / forklift</option><option>Heavy-haul trailer</option><option>Other</option></select></div>
+        <div class="fl"><label>Quantity</label><input type="text" placeholder="e.g. 2"></div>
+        <div class="fl"><label>Location</label><input type="text" placeholder="City"></div>
+        <div class="fl"><label>Name</label><input type="text" placeholder="Full name" required></div>
+        <div class="fl"><label>Phone or email</label><input type="text" placeholder="How to reach you" required></div>
       </div>
-      <button class="btn btn-sig" type="submit">Get my lift plan <span class="ar"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M1 7h11M7.5 2.5 12 7l-4.5 4.5" stroke="#fff" stroke-width="1.6" fill="none"/></svg></span></button>
-      <p class="note">NO OBLIGATION · FIXED QUOTE · 24/7 EMERGENCY LINE</p>
+      <button class="btn btn-sig" type="submit">Send request <span class="ar"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M1 7h11M7.5 2.5 12 7l-4.5 4.5" stroke="#fff" stroke-width="1.6" fill="none"/></svg></span></button>
+      <p class="note">NO OBLIGATION · FIXED QUOTE</p>
     </form>
   </div>
 </section>
 
-<!-- ═════════ FOOTER ═════════ -->
 <footer class="foot">
-  <div class="foot-g">
-    <div><h6>Safe Cranes</h6><p class="big">Lifting and loading equipment, engineered for zero harm.</p></div>
-    <div><h6>Services</h6><a href="#">Crane hire</a><a href="#">Contract lifting</a><a href="#">Rigging &amp; engineering</a><a href="#">Heavy haul</a><a href="#">Port handling</a></div>
-    <div><h6>Fleet</h6><a href="#">Mobile cranes</a><a href="#">Crawler cranes</a><a href="#">Pick &amp; carry</a><a href="#">Reach stackers</a><a href="#">Forklifts</a></div>
-    <div><h6>Contact</h6><a href="#">+00 800 7233 5438</a><a href="#">lifts@safecranes.example</a><a href="#">Depot &amp; yard address</a><a href="#">Careers</a></div>
+  <div>
+    <b>SAFE CRANES LIFTING &amp; LOADING EQUIPMENT TR L.L.C S.P</b><br>
+    <span class="mono">Trade licence 950061 · Reg. no. 930225</span>
   </div>
-  <div class="wordmark" aria-hidden="true"><span>Safe</span><span>Cranes</span></div>
-  <div class="foot-b"><span>© 2026 SAFE CRANES. ALL RIGHTS RESERVED.</span><span>PHOTOGRAPHY: UNSPLASH</span><span>PRIVACY · TERMS · CERTIFICATES</span></div>
+  <address style="font-style:normal">Shop 3, Malik Abdullah Mohammed Amin Bldg,<br>Sheikh Mohammed Bin Zayed Rd, Muwaileh, Sharjah, UAE</address>
+  <div><a href="tel:+971559631024">+971 55 963 1024</a><br><a href="mailto:Deepakbansal085@gmail.com">Deepakbansal085@gmail.com</a></div>
 </footer>
 
-<div class="toast" id="toast">Thanks — a lift engineer will be in touch shortly.</div>
+<div class="toast" id="toast">Thanks — we'll be in touch shortly.</div>
 
 <script>
 (() => {
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
-const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
-const lerp = (a, b, t) => a + (b - a) * t;
-const E = {
-  io: t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2,
-  o: t => 1 - Math.pow(1 - t, 3),
-  i: t => t * t * t,
-  s: t => -(Math.cos(Math.PI * t) - 1) / 2,
-  l: t => t
-};
-const seg = (p, a, b, e = E.io) => e(clamp((p - a) / (b - a)));
-const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const TOUCH = matchMedia('(hover: none), (max-width: 820px)').matches;
-const NS = 'http://www.w3.org/2000/svg';
-const S = (tag, attrs, parent) => { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); parent && parent.appendChild(n); return n; };
-
-/* ── NAV state ── */
 const nav = $('#nav');
-const darkSecs = $$('.safety, .foot, .ticker');
+addEventListener('scroll', () => nav.classList.toggle('solid', scrollY > 40), { passive: true });
 
-/* ── Reveal ── */
-const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .15 });
-$$('.rv').forEach(el => io.observe(el));
 
-/* ── Counters ── */
-const cio = new IntersectionObserver(es => es.forEach(e => {
-  if (!e.isIntersecting) return; cio.unobserve(e.target);
-  const el = e.target, to = +el.dataset.count, dec = +(el.dataset.dec || 0), t0 = performance.now();
-  const tick = now => { const k = E.o(clamp((now - t0) / 1800)); el.textContent = (to * k).toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec }); if (k < 1) requestAnimationFrame(tick); };
-  requestAnimationFrame(tick);
-}), { threshold: .6 });
-$$('[data-count]').forEach(el => cio.observe(el));
-
-/* ── Intro word reveal ── */
-const intro = $('#introTxt');
-const HL = ['engineer', 'every', 'lift', 'Heavy,', 'handled.'];
-intro.innerHTML = intro.textContent.split(' ').map(w => `<span class="w${HL.includes(w) ? ' hl' : ''}">${w}</span>`).join(' ');
-const words = $$('.w', intro);
-
-/* ── Fleet cards ── */
-const FLEET = [
-  { f: 'mobile',   c: '',  n: 'City crane',          m: 'SC-60 AT',   cap: 60,  s: [['Boom', '40 m'], ['Axles', '3'], ['Width', '2.55 m']] },
-  { f: 'mobile',   c: 'o', n: 'All-terrain crane',   m: 'SC-250 AT',  cap: 250, s: [['Boom', '70 m'], ['Axles', '5'], ['Jib', '+36 m']] },
-  { f: 'mobile',   c: 'w', n: 'Mega-lift crane',     m: 'SC-500 AT',  cap: 500, s: [['Boom', '84 m'], ['Axles', '8'], ['Jib', '+91 m']] },
-  { f: 'crawler',  c: 'k', n: 'Lattice crawler',     m: 'SC-300 C',   cap: 300, s: [['Boom', '96 m'], ['Track', '8.4 m'], ['Luffer', 'Yes']] },
-  { f: 'handling', c: 's', n: 'Reach stacker',       m: 'SC-RS45',    cap: 45,  s: [['Stack', '5 high'], ['Rows', '3'], ['Spreader', '20/40']] },
-  { f: 'handling', c: 'w', n: 'Pick & carry',        m: 'SC-PC14',    cap: 14,  s: [['Boom', '16 m'], ['Drive', '4×2'], ['Roads', 'Yes']] },
-  { f: 'handling', c: '',  n: 'Heavy forklift',      m: 'SC-FL16',    cap: 16,  s: [['Lift', '6 m'], ['Fuel', 'Diesel'], ['Forks', '2.4 m']] },
-  { f: 'haul',     c: 'o', n: 'Low-bed trailer',     m: 'SC-HL80',    cap: 80,  s: [['Deck', '13.6 m'], ['Axles', '4+3'], ['Ext.', '+6 m']] },
+/* equipment */
+const EQ = [
+  { c: '',  n: 'City crane',        m: 'SC-60 AT',  cap: 60,  s: '40 m boom · 3 axles' },
+  { c: 'o', n: 'All-terrain crane', m: 'SC-250 AT', cap: 250, s: '70 m boom · 5 axles' },
+  { c: 'w', n: 'Mega-lift crane',   m: 'SC-500 AT', cap: 500, s: '84 m boom · 8 axles' },
+  { c: 'k', n: 'Lattice crawler',   m: 'SC-300 C',  cap: 300, s: '96 m boom · luffing jib' },
+  { c: 's', n: 'Reach stacker',     m: 'SC-RS45',   cap: 45,  s: '5-high stack · 20/40 ft' },
+  { c: 'w', n: 'Pick & carry',      m: 'SC-PC14',   cap: 14,  s: '16 m boom · road legal' },
+  { c: '',  n: 'Heavy forklift',    m: 'SC-FL16',   cap: 16,  s: '6 m lift · diesel' },
+  { c: 'o', n: 'Low-bed trailer',   m: 'SC-HL80',   cap: 80,  s: '13.6 m deck · 4+3 axles' }
 ];
-const slingSvg = `<svg viewBox="0 0 100 70" preserveAspectRatio="none"><line x1="50" y1="0" x2="50" y2="-400" stroke="#0D0E10" stroke-width=".6" vector-effect="non-scaling-stroke"/><line x1="50" y1="0" x2="6" y2="70" stroke="#0D0E10" stroke-width="1.4" vector-effect="non-scaling-stroke"/><line x1="50" y1="0" x2="94" y2="70" stroke="#0D0E10" stroke-width="1.4" vector-effect="non-scaling-stroke"/></svg>`;
-$('#fTrack').innerHTML = FLEET.map((x, i) => `
-  <article class="card ${x.c}" data-f="${x.f}">
-    <div class="sl">${slingSvg}</div>
-    <div class="row"><span class="idx">${String(i + 1).padStart(2, '0')}</span><span class="model">${x.m}<br>MAX SWL</span></div>
-    <span class="go"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M1 13 13 1M4 1h9v9" stroke="currentColor" stroke-width="1.8" fill="none"/></svg></span>
-    <div><h4>${x.n}</h4><div class="cap">${x.cap}<small>T</small></div>
-    <dl>${x.s.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></div>
-  </article>`).join('');
-$('#filters').addEventListener('click', e => {
-  const b = e.target.closest('button'); if (!b) return;
-  $$('#filters button').forEach(x => x.classList.toggle('on', x === b));
-  $$('.card').forEach(c => c.classList.toggle('hide', b.dataset.f !== 'all' && c.dataset.f !== b.dataset.f));
+$('#eqGrid').innerHTML = EQ.map(x => `<article class="eq ${x.c}"><div><span class="m">${x.m}</span><h4>${x.n}</h4></div><div><div class="cap">${x.cap}<small>T</small></div><p class="specs">${x.s}</p><a href="#quote" data-item="${x.n}">Get price <span>→</span></a></div></article>`).join('');
+$('#eqGrid').addEventListener('click', e => {
+  const a = e.target.closest('a[data-item]'); if (!a) return;
+  const sel = $('#fItem'), name = a.dataset.item;
+  sel.value = /crawler/i.test(name) ? 'Crawler crane' : /crane/i.test(name) ? 'Mobile crane' : /trailer/i.test(name) ? 'Heavy-haul trailer' : 'Loader / forklift';
 });
-const tr = $('#fTrack');
-$('#fNext').onclick = () => tr.scrollBy({ left: 340, behavior: 'smooth' });
-$('#fPrev').onclick = () => tr.scrollBy({ left: -340, behavior: 'smooth' });
-let drag = null;
-tr.addEventListener('pointerdown', e => { drag = { x: e.clientX, s: tr.scrollLeft }; tr.style.scrollSnapType = 'none'; });
-addEventListener('pointerup', () => { drag = null; tr.style.scrollSnapType = ''; });
-tr.addEventListener('pointermove', e => { if (drag && e.pointerType === 'mouse') tr.scrollLeft = drag.s - (e.clientX - drag.x); });
 
-/* ── Mobile menu ── */
-const burger = $('#burger'), mMenu = $('#mMenu');
-const setMenu = on => { mMenu.classList.toggle('on', on); nav.classList.toggle('menu', on); burger.classList.toggle('x', on); burger.setAttribute('aria-expanded', on); document.documentElement.style.overflow = on ? 'hidden' : ''; };
-burger.addEventListener('click', () => setMenu(!mMenu.classList.contains('on')));
-mMenu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
-addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+/* form */
+$('#form').addEventListener('submit', e => { e.preventDefault(); const t = $('#toast'); t.classList.add('on'); setTimeout(() => t.classList.remove('on'), 3200); e.target.reset(); });
 
-/* ── Form ── */
-$('#seg').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; $$('#seg button').forEach(x => x.classList.toggle('on', x === b)); });
-$('#form').addEventListener('submit', e => { e.preventDefault(); const t = $('#toast'); t.classList.add('on'); setTimeout(() => t.classList.remove('on'), 3200); });
-
-/* ═══════════════ HERO MOTION ═══════════════ */
-const hLoad = $('#hLoad'), hSwing = $('#hSwing'), hBack = $('#hBack'), hFront = $('#hFront'), hShadow = $('#hShadow');
-let mx = 0, my = 0, smx = 0;
-addEventListener('pointermove', e => { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; });
-
-/* ═══════════════ JOURNEY SCENE ═══════════════ */
-const svg = $('#jsvg'), stage = $('#jStage'), journey = $('#journey');
-const U = 38, GROUND = 760;
-const PIV = { x: 360, y: 575 };
-const CW = 470.8, CH = 95, SPR_H = 67.9, TRUCK_H = 134.7;
-const TRUCK0 = 1160, TRUCK1 = 4063, TRUCK_C = 1.6 + CW / 2;          // container centre on the trailer
-const PICK = { x: 900, tipY: 80 };
-const PLACE = { x: TRUCK0 + TRUCK_C, tipY: 165 };
-const CT = { pick: 570, lift: 400, truck: GROUND - TRUCK_H - .1 };
-const HOOK_OFF = 220, SLING_X = 226;
-const SHIP_X = 4420, SC_SHIP = 1.75, SHIP_TOP = Math.round(792 - (575 - 175) * SC_SHIP) - CH;   // top of the bay just ahead of the bridge
-const GIRDER = -58;
-const STS = { x0: TRUCK1 + TRUCK_C, x1: SHIP_X + 735 * SC_SHIP, sMin: GIRDER + 20 };
-const SIDE = .66;   // share of the scroll used by the side-view scene
-const RANGES = [[0, .145], [.145, .29], [.29, .42], [.42, .62], [.62, .80], [.80, .95]];
-
-/* procedural backdrop + ship cargo */
-(function buildBackdrop() {
-  let seed = 7; const r = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-  const far = $('#bgFar'), mid = $('#bgMid');
-  for (let x = -2200; x < 4600;) {
-    const w = 40 + r() * 120, h = 40 + r() * 200;
-    S('rect', { x, y: GROUND - h, width: w, height: h + 4, fill: r() > .5 ? '#D5D1C9' : '#DAD6CF' }, far);
-    if (r() > .7) S('rect', { x: x + w * .3, y: GROUND - h - 30, width: 4, height: 30, fill: '#D5D1C9' }, far);
-    x += w + r() * 10;
-  }
-  [-900, 600, 1900, 3200].forEach(x => {
-    S('rect', { x, y: GROUND - 420, width: 8, height: 420, fill: '#CFCAC1' }, far);
-    S('rect', { x: x - 60, y: GROUND - 420, width: 260, height: 7, fill: '#CFCAC1' }, far);
-    S('line', { x1: x + 4, y1: GROUND - 460, x2: x + 190, y2: GROUND - 418, stroke: '#CFCAC1', 'stroke-width': 2 }, far);
-    S('line', { x1: x + 4, y1: GROUND - 460, x2: x - 56, y2: GROUND - 418, stroke: '#CFCAC1', 'stroke-width': 2 }, far);
-    S('rect', { x: x + 1, y: GROUND - 466, width: 6, height: 46, fill: '#CFCAC1' }, far);
-  });
-  for (let x = -1800; x < 6000;) {
-    const kind = r();
-    if (kind < .45) {
-      const w = 260 + r() * 260, h = 70 + r() * 70;
-      S('path', { d: `M${x} ${GROUND} V${GROUND - h} L${x + w / 2} ${GROUND - h - 26} L${x + w} ${GROUND - h} V${GROUND} Z`, fill: '#C9C4BB' }, mid);
-      S('rect', { x: x + 16, y: GROUND - h + 18, width: w - 32, height: 4, fill: '#BEB9AF' }, mid);
-      x += w + 60 + r() * 120;
-    } else if (kind < .85) {
-      const cols = 2 + (r() * 3 | 0);
-      for (let c = 0; c < cols; c++) { const tiers = 1 + (r() * 3 | 0); for (let t = 0; t < tiers; t++) S('rect', { x: x + c * 118, y: GROUND - (t + 1) * 52, width: 114, height: 50, fill: ['#C2BCB2', '#CBC6BD', '#BDB7AC'][(r() * 3) | 0] }, mid); }
-      x += cols * 118 + 80 + r() * 140;
-    } else {
-      S('rect', { x, y: GROUND - 300, width: 6, height: 300, fill: '#C2BCB2' }, mid);
-      S('rect', { x: x - 18, y: GROUND - 306, width: 42, height: 10, fill: '#C2BCB2' }, mid);
-      x += 160;
-    }
-  }
-  // waves
-  const wv = $('#waves');
-  [[796, .28, 2], [830, .14, 1.5], [880, .08, 1.5]].forEach(([y, o, w], i) => {
-    let d = `M4700 ${y}`; for (let x = 4700; x < 24000; x += 60) d += ` q15 ${i % 2 ? 3 : -3} 30 0 t30 0`;
-    S('path', { d, 'stroke-opacity': o, 'stroke-width': w }, wv);
-  });
-})();
-
-const el = {
-  bgFar: $('#bgFar'), bgMid: $('#bgMid'), boom: $('#boom'), bFly: $('#bFly'), bMid: $('#bMid'), bMidCap: $('#bMidCap'), bHead: $('#bHead'),
-  rod: $('#cylRod'), bar: $('#cylBar'), load: $('#load'), r1: $('#rope1'), r2: $('#rope2'), hb: $('#hblock'), slings: $('#slings'), sl1: $('#sl1'), sl2: $('#sl2'),
-  mover: $('#mover'), truck: $('#truck'), wheels: $$('#truck .wh'), ship: $('#ship'), waves: $('#waves'),
-  tBody: $('#tBody'), spreader: $('#spreader'), tc: [$('#tc1'), $('#tc2'), $('#tc3'), $('#tc4')],
-  sea: $('#jSea'), dusk: $('#jDusk'), clouds: $('#jClouds'), fog: $('#jFog'), end: $('#jEnd'), veil: $('#jVeil'), ui: $('.j-ui'),
-  aerial: $('#jAerial'), aSea: $('#aSea'), aAir: $('#aAir'), plane: $('#aPlane'), pshadow: $('#aPShadow'),
-  steps: $$('.j-step'), prog: $$('#jProg div'), hudStage: $('#hudStage'), hudBar: $('#hudBar'),
-  l: [$('#l1'), $('#l2'), $('#l3'), $('#l4')], v: [$('#v1'), $('#v2'), $('#v3'), $('#v4')]
-};
-el.pshadow.innerHTML = el.plane.innerHTML.replace(/\sid="[^"]*"/g, '');
-
-/* cloud banks: closed = centred over the stage, open = pushed to the edges */
-const CLOUDS = [
-  { s: -1, x: -10, y: -6, w: 64, h: 52 }, { s: -1, x: -18, y: 34, w: 72, h: 60 }, { s: -1, x: -4, y: 68, w: 60, h: 46 },
-  { s: 1, x: 48, y: -8, w: 66, h: 52 }, { s: 1, x: 54, y: 32, w: 70, h: 60 }, { s: 1, x: 44, y: 70, w: 64, h: 44 },
-  { s: -1, x: 18, y: 18, w: 46, h: 40 }, { s: 1, x: 34, y: 44, w: 44, h: 40 }, { s: -1, x: 22, y: 78, w: 56, h: 34 }
-].map(c => { const d = document.createElement('div'); d.className = 'cloud'; Object.assign(d.style, { left: c.x + '%', top: c.y + '%', width: c.w + 'vw', height: c.h + 'vh' }); el.clouds.appendChild(d); return { ...c, d }; });
-
-let vbW = 1600, vbH = 900;
-function sizeCam() { vbW = stage.clientWidth; vbH = stage.clientHeight; }
-function setCam(cx, z) {
-  const r = vbW / vbH; let h = 900 / z, w = h * r;
-  const minW = 1000 / z; if (w < minW) { w = minW; h = w / r; }
-  const bottom = r < 1 ? 980 : 900;
-  svg.setAttribute('viewBox', `${(cx - w / 2).toFixed(1)} ${(bottom - h).toFixed(1)} ${w.toFixed(1)} ${h.toFixed(1)}`);
+/* products */
+const P = [{"n": "Wireless Radio Remote Control", "c": "eot", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/wire-less-cmk.webp", "key": ["Cable-free", "EOT · Gantry"], "d": "Hand-held radio control that lets the operator walk clear of the load and watch the whole lift — no pendant cable to snag or trip over.", "sp": [["Use", "EOT, overhead & gantry cranes"], ["Link", "Interference-resistant radio"], ["Power", "Rechargeable, long battery life"], ["Fit", "Retrofit to existing panels"]], "hi": ["Operator stands clear", "No cable hazards", "Precise inching"]}, {"n": "Crane Limit Switches", "c": "eot", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/Lever-Limit-Switch.webp", "key": ["Lever", "Gravity", "Rotary"], "d": "Cuts hoist, cross-travel and long-travel motion at preset limits, stopping over-travel before it can damage the crane or the structure.", "sp": [["Types", "Lever, gravity counter-weight, rotary gear"], ["Use", "EOT, hoist & tower cranes"], ["Build", "Heavy-duty, harsh-environment"], ["Service", "Low maintenance"]], "hi": ["Prevents over-travel", "Hoist & travel", "Easy to install"]}, {"n": "Electro-Hydraulic Thruster Brake", "c": "eot", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/electro-hydraulic-cmk.webp", "key": ["Ø100–600 mm", "to 2,900 N·m"], "d": "Mill-duty spring-applied, thruster-released drum brake for hoist and travel drives. Sizes beyond 600 mm on request.", "sp": [["Supply", "440 V, 3-phase AC"], ["Drum dia.", "100 – 600 mm"], ["Torque", "60 – 2,900 N·m"], ["Models", "MDT-100-18 … MDT-500-68"]], "hi": ["Manual hand release", "Wear-limit sensor option", "Low-noise version"]}, {"n": "Crane Pendant Station", "c": "eot", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/PL05.webp", "key": ["Push-button", "IP-rated"], "d": "Ergonomic push-button pendant for crane and hoist control, built to shrug off impact, dust and moisture on the shop floor.", "sp": [["Series", "PL05 (multiple layouts)"], ["Use", "EOT cranes & hoists"], ["Build", "Impact, dust & moisture resistant"], ["Option", "Wired remote versions"]], "hi": ["Ergonomic grip", "Clear button legends", "Long service life"]}, {"n": "3-Phase DSL Indicating Lamp", "c": "safety", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/indicating-lamp-cmk.webp", "key": ["4.5 W / phase", "R · Y · B"], "d": "Ultra-bright LED lamps that show at a glance which phases of the down-shop lead are live — visible from the far end of the bay.", "sp": [["Power", "4.5 W per phase"], ["Colours", "Red, yellow, blue"], ["Wiring", "3 phases + common neutral"], ["Temp.", "Up to 85 °C"]], "hi": ["Omnidirectional LED", "Replaces incandescent", "Low running cost"]}, {"n": "Master Controller", "c": "eot", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/Master-Controller.webp", "key": ["500 V", "IP54"], "d": "Cab-mounted master switch for stepless, accurate control of hoisting, cross-travel and long-travel motions.", "sp": [["Rated voltage", "500 V"], ["Enclosure", "IP44 / IP54, MS sheet"], ["Thermal current", "40 A"], ["Mounting", "Horizontal or vertical"]], "hi": ["Master, drum & cam types", "Compact & ergonomic", "Continuous heavy duty"]}, {"n": "Rail Clamp", "c": "eot", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/rail-clamp.webp", "key": ["Cup type", "Flat type"], "d": "Cup- and flat-type clamps that hold crane rails true to the girder under repeated wheel loads.", "sp": [["Types", "Cup type, flat type"], ["Use", "Crane runway & crab rails"], ["Build", "Forged / fabricated steel"]], "hi": ["Easy to install", "Strong construction", "Robust in service"]}, {"n": "Brake Drum Geared Coupling", "c": "eot", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/break-drum-geared-coupling.webp", "key": ["Hoist", "Travel drives"], "d": "Brake drum and gear coupling in a single unit, joining motor and gearbox while giving the thruster brake its running surface.", "sp": [["Use", "Hoist & travel drives"], ["Pairs with", "Thruster brakes"], ["Build", "Machined, balanced drum"]], "hi": ["One-piece assembly", "Absorbs misalignment", "Made to drawing"]}, {"n": "Magnetic Lifter", "c": "eot", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/magnetic-lifter.webp", "key": ["Plates", "Billets", "Scrap"], "d": "Lifting magnet for fast, sling-free handling of steel plate, billets and scrap under an overhead crane.", "sp": [["Loads", "Plate, billets, scrap"], ["Use", "Overhead & EOT cranes"], ["Sizing", "To load and duty cycle"]], "hi": ["No slinging", "Faster cycles", "Steel yards & mills"]}, {"n": "Crane Wheels", "c": "eot", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/Crane-Wheels.webp", "key": ["LT · CT", "Made to size"], "d": "Long- and cross-travel wheels machined to your rail profile and load, for smooth running and long tread life.", "sp": [["Use", "Long & cross travel"], ["Profile", "To suit rail section"], ["Supply", "Wheels or complete blocks"]], "hi": ["Machined to drawing", "Hardened tread option", "Replacement or new"]}, {"n": "Rubber Buffer", "c": "eot", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/rane-spares-accessories-rubber-buffer.webp", "key": ["End stops", "Many sizes"], "d": "High-grade rubber end-stop buffers that soak up impact at runway ends and between cranes.", "sp": [["Material", "High-grade rubber compound"], ["Sizes", "Range to suit crane class"], ["Mounting", "Standard bolt patterns"]], "hi": ["Repeated-impact rated", "Easy to mount", "Protects structure"]}, {"n": "Industrial Foot Switch", "c": "auto", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/foot-switch.jpg", "key": ["IP65", "1NO / 1NO+1NC"], "d": "Guarded foot pedal for hands-free machine control — dust-tight, water-jet resistant and built for shop-floor abuse.", "sp": [["Protection", "IP65"], ["Contacts", "1NO or 1NO + 1NC"], ["Action", "Momentary or maintained"], ["Codes", "CMKY001/002 · CMKR001/002"]], "hi": ["Safety guard cover", "Ergonomic pedal", "Continuous duty"]}, {"n": "Flat Cable", "c": "cable", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/flat-cable.webp", "key": ["450/750 V", "4–18 core"], "d": "Flame-resistant flat festoon cable with numbered cores and an earth conductor, for crane and hoist feeds.", "sp": [["Voltage", "450 / 750 V"], ["Cores", "4×1.5 to 18×1.5 mm²"], ["Temp.", "−5 °C to +70 °C"], ["Standard", "CEI 20-22 II flame resistant"]], "hi": ["Numbered cores", "Yellow/green earth", "Blue sheath"]}, {"n": "Pendant Round Cable", "c": "cable", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/round-cable.webp", "key": ["300/500 V", "Steel strain cords"], "d": "Round pendant cable with twin 2 mm steel strain-relief cords, so the pendant hangs on the wires, not the conductors.", "sp": [["Voltage", "300 / 500 V"], ["Cores", "8×1.5 to 18×1.5 mm²"], ["Strain relief", "2 × 2 mm steel wire"], ["Temp.", "−5 °C to +70 °C"]], "hi": ["Dual strain relief", "Flame resistant", "Numbered cores"]}, {"n": "Shrouded DSL Busbar", "c": "power", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/EOT-Crane-DSL-Busbar-Manufacturers.jpg", "key": ["Finger-safe", "EOT runways"], "d": "Insulated down-shop lead busbar that powers EOT cranes along the runway with live parts fully shrouded.", "sp": [["Use", "EOT crane runways"], ["Safety", "Shrouded, touch-safe"], ["Pairs with", "Current collectors, DSL lamps"]], "hi": ["Replaces bare DSL", "Compact run", "Low maintenance"]}, {"n": "Enclosed Conductor Bar", "c": "power", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/enclosed-conductor-bar.webp", "key": ["40–160 A", "ETP copper"], "d": "Fully enclosed multi-pole conductor rail with internal collector trolley — clean, compact power for light cranes and monorails.", "sp": [["Current", "40 – 160 A"], ["Lines", "TR-60 · TR85H5P · TR85H7P · MP04P"], ["Conductor", "ETP copper strip"], ["Standards", "CEI EN 60439-1"]], "hi": ["Dust protected", "Multi-pole", "Indoor runways"]}, {"n": "Flexible Conductor Rail", "c": "power", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/flexible-insulated-conductor-rail-system.webp", "key": ["Jointless", "OFC copper"], "d": "Continuous, jointless insulated conductor rail on a reel — bends round curves and installs fast with no splice points.", "sp": [["Conductor", "99.99 % oxygen-free copper"], ["Housing", "PVC, −40 °C to 70 °C"], ["Min. bend", "750 mm radius"], ["Joints", "None — continuous length"]], "hi": ["Low voltage drop", "Low noise", "Long service life"]}, {"n": "Copper Headed Rail", "c": "power", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/copper-headed-rail.webp", "key": ["495–1,000 A", "Heavy duty"], "d": "Steel rail with a copper running head for high-current feeds on steel-plant and port cranes.", "sp": [["Current", "495 – 1,000 A continuous"], ["Models", "CMK/F 45/50 … 45/300"], ["Resistance", "0.178 – 0.051 Ω / km"]], "hi": ["High amperage", "Mill duty", "Port & steel plants"]}, {"n": "C-Rail Festoon System", "c": "power", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/festoon-system-c-rail.webp", "key": ["SS304 · SS316", "30×32 track"], "d": "Stainless C-track with cable trolleys and brackets that carry festoon cables neatly along the crane bridge.", "sp": [["Track", "C-rail, 30×32"], ["Material", "SS304 general · SS316 marine"], ["Includes", "Trolleys, brackets, festoon cable"]], "hi": ["Prevents cable wear", "Corrosion resistant", "Outdoor & marine"]}, {"n": "Current Collectors", "c": "power", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/Gravity-Type-Current-Collector.webp", "key": ["125 A", "250 A"], "d": "Gravity-type and copper-shoe collectors that pick power off DSL busbars and angle conductors with steady contact.", "sp": [["Ratings", "125 A · 250 A"], ["Types", "Gravity, copper shoe, MS angle"], ["Use", "EOT cranes, crab feeds"]], "hi": ["Continuous pickup", "Low wear", "Easy to replace"]}];
+const CAT = { eot: 'EOT crane components', power: 'Power distribution', cable: 'Cables', safety: 'Safety', auto: 'Automation' };
+const PH = '<div class="p-ph"><svg viewBox="0 0 60 60" fill="none" stroke="#FF5B1F" stroke-width="2"><rect x="8" y="14" width="44" height="32" rx="4"/><circle cx="22" cy="30" r="6"/><path d="M34 24h12M34 30h12M34 36h8"/></svg></div>';
+const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const pic = x => x.img ? `<img src="${x.img}" alt="${esc(x.n)}" loading="lazy" referrerpolicy="no-referrer" data-try="0">` : PH;
+document.addEventListener('error', e => {
+  const im = e.target; if (!(im instanceof HTMLImageElement) || im.dataset.try == null) return;
+  const n = +im.dataset.try;
+  if (n < 2) { im.dataset.try = n + 1; setTimeout(() => { im.src = im.src.split('?')[0] + '?r=' + (n + 1); }, 1200 * (n + 1)); }
+  else { const card = im.closest('.p-card'); if (card) { card.remove(); cards.splice(cards.indexOf(card), 1); apply(); } else im.outerHTML = PH; }
+}, true);
+const grid = $('#pGrid'), more = $('#pMore');
+grid.innerHTML = P.map((x, i) => `<button class="p-card" data-c="${x.c}" data-i="${i}" aria-haspopup="dialog"><div class="p-img">${pic(x)}</div><div class="p-body"><span class="cat">${CAT[x.c]}</span><h3>${esc(x.n)}</h3><span class="buy">View &amp; quote →</span></div></button>`).join('');
+const cards = [...grid.children];
+let cat = 'all', open = false;
+const LIMIT = () => innerWidth < 820 ? 6 : 8;
+function apply() {
+  const list = cards.filter(c => cat === 'all' || c.dataset.c === cat);
+  cards.forEach(c => c.hidden = true);
+  list.forEach((c, i) => c.hidden = !open && i >= LIMIT());
+  more.parentElement.style.display = list.length > LIMIT() && !open ? '' : 'none';
 }
+$('#pFilters').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  [...b.parentElement.children].forEach(x => x.classList.toggle('on', x === b));
+  cat = b.dataset.p; apply();
+});
+more.addEventListener('click', () => { open = true; apply(); });
+addEventListener('resize', apply); apply();
 
-let phi = 0, phiV = 0, prevTip = null, prevVx = 0, lastTruck = TRUCK0, speedS = 0;
-
-function render(p, t) {
-  const q = clamp(p / SIDE);
-
-  /* ── 1. Mobile crane: hook / boom kinematics ── */
-  let tipX = PICK.x, tipY = PICK.tipY, cable, craneAtt = false, slingO = 0, swingK = 1;
-  const a = seg(q, .03, .10), b = seg(q, .12, .20), c = seg(q, .20, .33), d = seg(q, .33, .40), e = seg(q, .40, .44);
-  cable = lerp(150, CT.pick - HOOK_OFF - PICK.tipY, a);
-  if (q >= .10) { craneAtt = true; slingO = seg(q, .10, .12, E.l); }
-  if (q >= .12) cable = lerp(CT.pick - HOOK_OFF - PICK.tipY, CT.lift - HOOK_OFF - PICK.tipY, b);
-  if (q >= .20) {
-    tipX = lerp(PICK.x, PLACE.x, c);
-    tipY = lerp(PICK.tipY, PLACE.tipY, c) - Math.sin(c * Math.PI) * 30;
-    cable = (CT.lift - Math.sin(c * Math.PI) * 24) - HOOK_OFF - tipY;
-  }
-  if (q >= .33) { tipX = PLACE.x; tipY = PLACE.tipY; cable = lerp(CT.lift - HOOK_OFF - PLACE.tipY, CT.truck - HOOK_OFF - PLACE.tipY, d); }
-  if (q >= .40) { craneAtt = false; slingO = 1 - seg(q, .40, .42, E.l); cable = lerp(CT.truck - HOOK_OFF - PLACE.tipY, 110, e); }
-  if (craneAtt) swingK = Math.min(seg(q, .12, .16, E.l), 1 - seg(q, .35, .40, E.l));
-
-  if (prevTip === null) prevTip = tipX;
-  const vx = tipX - prevTip, ax = clamp(vx - prevVx, -14, 14); prevVx = vx; prevTip = tipX;
-  phiV += ax * .26 - phi * .018 - phiV * .07; phi = clamp(phi + phiV, -6, 6);
-  if (RM) phi = 0;
-  const ph = phi * swingK + (craneAtt ? 0 : Math.sin(t * 1.4) * .6);
-
-  const dx = tipX - PIV.x, dy = PIV.y - tipY, L = Math.hypot(dx, dy), th = Math.atan2(dy, dx), thD = th * 180 / Math.PI;
-  el.boom.setAttribute('transform', `translate(${PIV.x} ${PIV.y}) rotate(${-thD})`);
-  const ext = Math.max(0, L - 732);
-  el.bMid.setAttribute('x', 40 + ext * .5); el.bMidCap.setAttribute('x', 40 + ext * .5 + 440);
-  el.bFly.setAttribute('x', L - 470);
-  el.bHead.setAttribute('transform', `translate(${L} 0)`);
-  const cs = Math.cos(th), sn = Math.sin(th);
-  const W = { x: PIV.x + 230 * cs + 24 * sn, y: PIV.y - 230 * sn + 24 * cs }, B0 = { x: 420, y: 612 };
-  el.rod.setAttribute('x1', B0.x); el.rod.setAttribute('y1', B0.y); el.rod.setAttribute('x2', W.x); el.rod.setAttribute('y2', W.y);
-  el.bar.setAttribute('x1', B0.x); el.bar.setAttribute('y1', B0.y); el.bar.setAttribute('x2', lerp(B0.x, W.x, .58)); el.bar.setAttribute('y2', lerp(B0.y, W.y, .58));
-
-  el.load.setAttribute('transform', `translate(${tipX.toFixed(2)} ${tipY.toFixed(2)}) rotate(${ph.toFixed(3)})`);
-  el.r1.setAttribute('y2', cable); el.r2.setAttribute('y2', cable);
-  el.hb.setAttribute('transform', `translate(0 ${cable})`);
-  const hy = cable + 70, cy = cable + HOOK_OFF;
-  [[el.sl1, -SLING_X], [el.sl2, SLING_X]].forEach(([l, x]) => { l.setAttribute('x1', 0); l.setAttribute('y1', hy); l.setAttribute('x2', x); l.setAttribute('y2', cy); });
-  el.slings.setAttribute('opacity', slingO);
-
-  /* ── 2. Truck (real render, wheels spin) ── */
-  const g = seg(q, .44, .63, E.io);
-  const truckX = lerp(TRUCK0, TRUCK1, g);
-  el.truck.setAttribute('transform', `translate(${truckX.toFixed(2)} ${(GROUND - TRUCK_H).toFixed(1)})`);
-  const rot = (truckX - TRUCK0) / 16.5 * 57.2958;
-  el.wheels.forEach(w => w.setAttribute('transform', `translate(${w.dataset.x} ${w.dataset.y}) rotate(${rot.toFixed(2)})`));
-  const vTruck = truckX - lastTruck; lastTruck = truckX; speedS = lerp(speedS, Math.abs(vTruck), .08);
-
-  /* ── 3. Ship-to-shore crane with real spreader ── */
-  let tx = STS.x0, sTop = STS.sMin, stsAtt = false;
-  const s1 = seg(q, .64, .68), s2 = seg(q, .69, .725), s3 = seg(q, .725, .79), s4 = seg(q, .79, .83), s5 = seg(q, .835, .86);
-  sTop = lerp(STS.sMin, CT.truck - SPR_H, s1);
-  if (q >= .68) stsAtt = true;
-  if (q >= .69) sTop = lerp(CT.truck - SPR_H, STS.sMin, s2);
-  if (q >= .725) tx = lerp(STS.x0, STS.x1, s3);
-  if (q >= .79) { tx = STS.x1; sTop = lerp(STS.sMin, SHIP_TOP - SPR_H, s4); }
-  if (q >= .83) { stsAtt = false; sTop = lerp(SHIP_TOP - SPR_H, STS.sMin, s5); }
-  el.tBody.setAttribute('x', tx - 55);
-  el.spreader.setAttribute('transform', `translate(${tx.toFixed(2)} ${sTop.toFixed(2)})`);
-  [[-40, -12], [-18, -5], [18, 5], [40, 12]].forEach(([a1, a2], i) => { const l = el.tc[i]; l.setAttribute('x1', tx + a1); l.setAttribute('y1', GIRDER); l.setAttribute('x2', tx + a2); l.setAttribute('y2', sTop + 3); });
-
-  /* ── 4. Ship sails ── */
-  const sh = seg(q, .86, .97, E.s);
-  const shipDX = sh * 2200, bob = Math.sin(t * 1.1) * 2.2;
-  el.ship.setAttribute('transform', `translate(${SHIP_X + shipDX} ${bob.toFixed(2)})`);
-  el.waves.setAttribute('transform', `translate(${(-(t * 26) % 60).toFixed(1)} 0)`);
-
-  /* ── 5. The branded container ── */
-  let mT;
-  if (craneAtt) mT = `translate(${tipX.toFixed(2)} ${tipY.toFixed(2)}) rotate(${ph.toFixed(3)}) translate(${-CW / 2} ${cy.toFixed(2)})`;
-  else if (stsAtt) mT = `translate(${(tx - CW / 2).toFixed(2)} ${(sTop + SPR_H).toFixed(2)})`;
-  else if (q < .10) mT = `translate(${PICK.x - CW / 2} ${CT.pick})`;
-  else if (q < .83) mT = `translate(${(truckX + 1.6).toFixed(2)} ${CT.truck})`;
-  else mT = `translate(${(STS.x1 - CW / 2 + shipDX).toFixed(2)} ${(SHIP_TOP + bob).toFixed(2)})`;
-  el.mover.setAttribute('transform', mT);
-
-  /* ── 6. Camera ── */
-  const f1 = seg(q, .40, .46), f2 = seg(q, .60, .68), f3 = seg(q, .86, .97, E.s);
-  const f0 = seg(q, .16, .34);
-  let cx = lerp(900, truckX + 300, f1), z = lerp(.86, 1, f1);
-  if (q < .46) cx = lerp(lerp(900, 1080, f0), truckX + 300, f1);
-  cx = lerp(cx, 5180, f2); z = lerp(z, .5, f2);
-  cx = lerp(cx, 5180 + shipDX * .6, f3); z = lerp(z, .46, f3);
-  setCam(cx, z);
-  el.bgFar.setAttribute('transform', `translate(${(cx * .75).toFixed(1)} 0)`);
-  el.bgMid.setAttribute('transform', `translate(${(cx * .45).toFixed(1)} 0)`);
-  el.bgMid.setAttribute('opacity', 1 - seg(q, .6, .75) * .55);
-  el.sea.style.opacity = seg(q, .56, .72, E.l);
-
-  /* ── 7. Clouds → aerial sea → air ── */
-  const cover = clamp(seg(p, .585, .645) - seg(p, .675, .735) + seg(p, .775, .812) - seg(p, .826, .868));
-  const cloudIn = seg(p, .575, .615, E.l);
-  CLOUDS.forEach(c => {
-    c.d.style.transform = `translateX(${((1 - cover) * c.s * 58).toFixed(2)}vw) scale(${(.85 + cover * .3).toFixed(3)})`;
-    c.d.style.opacity = (cloudIn * (.5 + .5 * cover)).toFixed(3);
-  });
-  el.fog.style.opacity = (cover * .92).toFixed(3);
-  const aer = seg(p, .632, .652, E.l);
-  el.aerial.style.opacity = aer;
-  const swap = seg(p, .808, .83, E.l);
-  const ks = seg(p, .63, .83, E.l), ka = seg(p, .80, 1, E.l);
-  el.aSea.style.opacity = 1 - swap;
-  el.aSea.style.transform = `translateY(${(5 - 11 * ks).toFixed(2)}%) scale(${(1.38 - .26 * ks).toFixed(3)})`;
-  el.aAir.style.opacity = swap;
-  el.aAir.style.transform = `translate(${(3 - 6 * ka).toFixed(2)}%, ${(-2 + 5 * ka).toFixed(2)}%) scale(${(1.22 - .1 * ka).toFixed(3)})`;
-  // airplane crosses diagonally, its shadow trails on the cloud deck below
-  const pp = seg(p, .835, .955, E.l), Wp = el.plane.offsetWidth || 500;
-  const port = vbW < vbH;
-  const x0 = -.3 * vbW, y0 = (port ? 1.3 : 1.2) * vbH, x1 = (port ? 1.35 : 1.15) * vbW, y1 = (port ? .3 : -.4) * vbH;
-  const px = lerp(x0, x1, pp), py = lerp(y0, y1, pp), hd = Math.atan2(x1 - x0, -(y1 - y0)) * 180 / Math.PI;
-  const bank = Math.sin(pp * Math.PI) * 3;
-  const vis = pp > 0 && pp < 1 ? 1 : 0;
-  el.plane.style.opacity = vis; el.pshadow.style.opacity = vis * .16;
-  el.plane.style.transform = `translate(${(px - Wp / 2).toFixed(1)}px, ${(py - Wp / 2).toFixed(1)}px) rotate(${(hd + bank).toFixed(2)}deg)`;
-  el.pshadow.style.transform = `translate(${(px - Wp / 2 + Wp * .16).toFixed(1)}px, ${(py - Wp / 2 + Wp * .26).toFixed(1)}px) rotate(${(hd + bank).toFixed(2)}deg) scale(.86)`;
-
-  /* ── 8. Finale ── */
-  el.veil.style.opacity = seg(p, .945, .978, E.l);
-  el.ui.style.opacity = 1 - seg(p, .94, .965, E.l);
-  const endO = seg(p, .955, .99, E.l);
-  el.end.style.opacity = endO; el.end.style.transform = `translateY(${(1 - endO) * 30}px)`;
-  el.end.classList.toggle('on', endO > .5);
-
-  /* ── 9. UI ── */
-  let stepIdx = RANGES.findIndex(([, hi]) => p < hi); if (stepIdx < 0) stepIdx = 5;
-  el.steps.forEach((s, i) => s.classList.toggle('on', i === stepIdx));
-  el.prog.forEach((dv, i) => { dv.classList.toggle('on', i === stepIdx); dv.querySelector('i').style.width = clamp((p - RANGES[i][0]) / (RANGES[i][1] - RANGES[i][0])) * 100 + '%'; });
-  el.hudStage.textContent = `STAGE 0${stepIdx + 1}/06`;
-  el.hudBar.style.width = (p * 100).toFixed(1) + '%';
-  const $u = (v, u) => `${v}<small>${u}</small>`;
-  const jit = Math.sin(t * 7) * .04;
-  let rows;
-  if (stepIdx < 2) {
-    const hookY = tipY + cable + 76;
-    rows = [['Load', $u(craneAtt ? (24.6 + jit).toFixed(1) : '0.0', 't')], ['Hook height', $u(((GROUND - hookY) / U).toFixed(1), 'm')], ['Radius', $u(((tipX - PIV.x) / U).toFixed(1), 'm')], ['Boom angle', $u(thD.toFixed(1), '°')]];
-  } else if (stepIdx === 2) {
-    rows = [['Load', $u('24.6', 't')], ['Speed', $u((speedS * 4.2).toFixed(0), 'km/h')], ['Distance', $u(((truckX - TRUCK0) / (TRUCK1 - TRUCK0) * 42).toFixed(1), 'km')], ['Route', 'YARD → QUAY']];
-  } else if (stepIdx === 3) {
-    rows = [['Load', $u(stsAtt ? (24.6 + jit).toFixed(1) : '0.0', 't')], ['Spreader ht', $u(((GROUND - sTop - SPR_H) / U).toFixed(1), 'm')], ['Outreach', $u(((tx - 4560) / U).toFixed(1), 'm')], ['Vessel', 'SC MERIDIAN']];
-  } else if (stepIdx === 4) {
-    rows = [['Load', $u('24.6', 't')], ['Speed', $u((18.2 + Math.sin(t * .6) * .3).toFixed(1), 'kn')], ['Heading', $u('284', '°')], ['Mode', 'SEA FREIGHT']];
-  } else {
-    rows = [['Load', $u('24.6', 't')], ['Altitude', $u(Math.round(lerp(28400, 35000, pp)).toLocaleString('en-US'), 'ft')], ['Ground spd', $u((868 + Math.sin(t) * 3).toFixed(0), 'km/h')], ['Mode', 'AIR FREIGHT']];
-  }
-  rows.forEach(([l, v], i) => { if (el.l[i].textContent !== l) el.l[i].textContent = l; if (el.v[i].innerHTML !== v) el.v[i].innerHTML = v; });
+const dlg = $('#pDlg'); let last = null;
+function show(i) {
+  const x = P[i]; last = document.activeElement;
+  $('#pdImg').innerHTML = pic(x);
+  $('#pdCat').textContent = CAT[x.c];
+  $('#pdName').textContent = x.n;
+  $('#pdDesc').textContent = x.d;
+  $('#pdSpec').innerHTML = x.sp.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('');
+  dlg.classList.add('on'); document.documentElement.style.overflow = 'hidden';
+  $('.p-x', dlg).focus();
 }
-
-/* ═══════════════ LOOP ═══════════════ */
-let pT = 0, pS = 0, heroY = 0, inJ = false;
-function measure() {
-  const r = journey.getBoundingClientRect();
-  const total = journey.offsetHeight - innerHeight;
-  pT = clamp(-r.top / total);
-  inJ = r.top < innerHeight && r.bottom > 0;
-  heroY = scrollY;
-  // nav colour
-  const y = 38; let dark = false;
-  darkSecs.forEach(s => { const b = s.getBoundingClientRect(); if (b.top <= y && b.bottom >= y) dark = true; });
-  nav.classList.toggle('dark', dark);
-  nav.classList.toggle('solid', scrollY > 40);
-  // intro words
-  const ir = intro.getBoundingClientRect(); const k = clamp((innerHeight * .85 - ir.top) / (ir.height + innerHeight * .35));
-  const n = Math.floor(k * words.length); words.forEach((w, i) => w.classList.toggle('on', i < n));
-}
-addEventListener('scroll', measure, { passive: true });
-addEventListener('resize', () => { sizeCam(); measure(); });
-sizeCam(); measure();
-
-function loop(now) {
-  const t = now / 1000;
-  // hero
-  smx = lerp(smx, mx, .05);
-  if (heroY < innerHeight * 1.2) {
-    const sway = RM ? 0 : Math.sin(t * .9) * 1.1 + smx * 2.2;
-    hSwing.setAttribute('transform', `rotate(${sway.toFixed(3)} 450 -400)`);
-    hLoad.style.transform = `translate(-50%, ${(-heroY * .55).toFixed(1)}px)`;
-    hShadow.setAttribute('opacity', clamp(1 - heroY / 300));
-    hBack.style.transform = `translateY(${(heroY * .18).toFixed(1)}px)`;
-    hFront.style.transform = `translateY(${(-heroY * .12).toFixed(1)}px)`;
-  }
-  // journey
-  pS = RM ? pT : lerp(pS, pT, TOUCH ? .16 : .085);
-  if (inJ || Math.abs(pS - pT) > .0005) render(pS, t);
-  requestAnimationFrame(loop);
-}
-render(0, 0);
-requestAnimationFrame(loop);
-})();
-</script>
-
-<script>
-/* ═══════════════ PRODUCTS ═══════════════ */
-(() => {
-  const P = [{"n": "Wireless Radio Remote Control", "c": "eot", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/wire-less-cmk.webp", "key": ["Cable-free", "EOT · Gantry"], "d": "Hand-held radio control that lets the operator walk clear of the load and watch the whole lift — no pendant cable to snag or trip over.", "sp": [["Use", "EOT, overhead & gantry cranes"], ["Link", "Interference-resistant radio"], ["Power", "Rechargeable, long battery life"], ["Fit", "Retrofit to existing panels"]], "hi": ["Operator stands clear", "No cable hazards", "Precise inching"]}, {"n": "Crane Limit Switches", "c": "eot", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/Lever-Limit-Switch.webp", "key": ["Lever", "Gravity", "Rotary"], "d": "Cuts hoist, cross-travel and long-travel motion at preset limits, stopping over-travel before it can damage the crane or the structure.", "sp": [["Types", "Lever, gravity counter-weight, rotary gear"], ["Use", "EOT, hoist & tower cranes"], ["Build", "Heavy-duty, harsh-environment"], ["Service", "Low maintenance"]], "hi": ["Prevents over-travel", "Hoist & travel", "Easy to install"]}, {"n": "Electro-Hydraulic Thruster Brake", "c": "eot", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/electro-hydraulic-cmk.webp", "key": ["Ø100–600 mm", "to 2,900 N·m"], "d": "Mill-duty spring-applied, thruster-released drum brake for hoist and travel drives. Sizes beyond 600 mm on request.", "sp": [["Supply", "440 V, 3-phase AC"], ["Drum dia.", "100 – 600 mm"], ["Torque", "60 – 2,900 N·m"], ["Models", "MDT-100-18 … MDT-500-68"]], "hi": ["Manual hand release", "Wear-limit sensor option", "Low-noise version"]}, {"n": "Crane Pendant Station", "c": "eot", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/PL05.webp", "key": ["Push-button", "IP-rated"], "d": "Ergonomic push-button pendant for crane and hoist control, built to shrug off impact, dust and moisture on the shop floor.", "sp": [["Series", "PL05 (multiple layouts)"], ["Use", "EOT cranes & hoists"], ["Build", "Impact, dust & moisture resistant"], ["Option", "Wired remote versions"]], "hi": ["Ergonomic grip", "Clear button legends", "Long service life"]}, {"n": "3-Phase DSL Indicating Lamp", "c": "safety", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/indicating-lamp-cmk.webp", "key": ["4.5 W / phase", "R · Y · B"], "d": "Ultra-bright LED lamps that show at a glance which phases of the down-shop lead are live — visible from the far end of the bay.", "sp": [["Power", "4.5 W per phase"], ["Colours", "Red, yellow, blue"], ["Wiring", "3 phases + common neutral"], ["Temp.", "Up to 85 °C"]], "hi": ["Omnidirectional LED", "Replaces incandescent", "Low running cost"]}, {"n": "Master Controller", "c": "eot", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/Master-Controller.webp", "key": ["500 V", "IP54"], "d": "Cab-mounted master switch for stepless, accurate control of hoisting, cross-travel and long-travel motions.", "sp": [["Rated voltage", "500 V"], ["Enclosure", "IP44 / IP54, MS sheet"], ["Thermal current", "40 A"], ["Mounting", "Horizontal or vertical"]], "hi": ["Master, drum & cam types", "Compact & ergonomic", "Continuous heavy duty"]}, {"n": "Rail Clamp", "c": "eot", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/rail-clamp.webp", "key": ["Cup type", "Flat type"], "d": "Cup- and flat-type clamps that hold crane rails true to the girder under repeated wheel loads.", "sp": [["Types", "Cup type, flat type"], ["Use", "Crane runway & crab rails"], ["Build", "Forged / fabricated steel"]], "hi": ["Easy to install", "Strong construction", "Robust in service"]}, {"n": "Brake Drum Geared Coupling", "c": "eot", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/break-drum-geared-coupling.webp", "key": ["Hoist", "Travel drives"], "d": "Brake drum and gear coupling in a single unit, joining motor and gearbox while giving the thruster brake its running surface.", "sp": [["Use", "Hoist & travel drives"], ["Pairs with", "Thruster brakes"], ["Build", "Machined, balanced drum"]], "hi": ["One-piece assembly", "Absorbs misalignment", "Made to drawing"]}, {"n": "Magnetic Lifter", "c": "eot", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/magnetic-lifter.webp", "key": ["Plates", "Billets", "Scrap"], "d": "Lifting magnet for fast, sling-free handling of steel plate, billets and scrap under an overhead crane.", "sp": [["Loads", "Plate, billets, scrap"], ["Use", "Overhead & EOT cranes"], ["Sizing", "To load and duty cycle"]], "hi": ["No slinging", "Faster cycles", "Steel yards & mills"]}, {"n": "Crane Wheels", "c": "eot", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/Crane-Wheels.webp", "key": ["LT · CT", "Made to size"], "d": "Long- and cross-travel wheels machined to your rail profile and load, for smooth running and long tread life.", "sp": [["Use", "Long & cross travel"], ["Profile", "To suit rail section"], ["Supply", "Wheels or complete blocks"]], "hi": ["Machined to drawing", "Hardened tread option", "Replacement or new"]}, {"n": "Rubber Buffer", "c": "eot", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/rane-spares-accessories-rubber-buffer.webp", "key": ["End stops", "Many sizes"], "d": "High-grade rubber end-stop buffers that soak up impact at runway ends and between cranes.", "sp": [["Material", "High-grade rubber compound"], ["Sizes", "Range to suit crane class"], ["Mounting", "Standard bolt patterns"]], "hi": ["Repeated-impact rated", "Easy to mount", "Protects structure"]}, {"n": "Industrial Foot Switch", "c": "auto", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/foot-switch.jpg", "key": ["IP65", "1NO / 1NO+1NC"], "d": "Guarded foot pedal for hands-free machine control — dust-tight, water-jet resistant and built for shop-floor abuse.", "sp": [["Protection", "IP65"], ["Contacts", "1NO or 1NO + 1NC"], ["Action", "Momentary or maintained"], ["Codes", "CMKY001/002 · CMKR001/002"]], "hi": ["Safety guard cover", "Ergonomic pedal", "Continuous duty"]}, {"n": "Flat Cable", "c": "cable", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/flat-cable.webp", "key": ["450/750 V", "4–18 core"], "d": "Flame-resistant flat festoon cable with numbered cores and an earth conductor, for crane and hoist feeds.", "sp": [["Voltage", "450 / 750 V"], ["Cores", "4×1.5 to 18×1.5 mm²"], ["Temp.", "−5 °C to +70 °C"], ["Standard", "CEI 20-22 II flame resistant"]], "hi": ["Numbered cores", "Yellow/green earth", "Blue sheath"]}, {"n": "Pendant Round Cable", "c": "cable", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/round-cable.webp", "key": ["300/500 V", "Steel strain cords"], "d": "Round pendant cable with twin 2 mm steel strain-relief cords, so the pendant hangs on the wires, not the conductors.", "sp": [["Voltage", "300 / 500 V"], ["Cores", "8×1.5 to 18×1.5 mm²"], ["Strain relief", "2 × 2 mm steel wire"], ["Temp.", "−5 °C to +70 °C"]], "hi": ["Dual strain relief", "Flame resistant", "Numbered cores"]}, {"n": "Shrouded DSL Busbar", "c": "power", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/EOT-Crane-DSL-Busbar-Manufacturers.jpg", "key": ["Finger-safe", "EOT runways"], "d": "Insulated down-shop lead busbar that powers EOT cranes along the runway with live parts fully shrouded.", "sp": [["Use", "EOT crane runways"], ["Safety", "Shrouded, touch-safe"], ["Pairs with", "Current collectors, DSL lamps"]], "hi": ["Replaces bare DSL", "Compact run", "Low maintenance"]}, {"n": "Enclosed Conductor Bar", "c": "power", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/enclosed-conductor-bar.webp", "key": ["40–160 A", "ETP copper"], "d": "Fully enclosed multi-pole conductor rail with internal collector trolley — clean, compact power for light cranes and monorails.", "sp": [["Current", "40 – 160 A"], ["Lines", "TR-60 · TR85H5P · TR85H7P · MP04P"], ["Conductor", "ETP copper strip"], ["Standards", "CEI EN 60439-1"]], "hi": ["Dust protected", "Multi-pole", "Indoor runways"]}, {"n": "Flexible Conductor Rail", "c": "power", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/flexible-insulated-conductor-rail-system.webp", "key": ["Jointless", "OFC copper"], "d": "Continuous, jointless insulated conductor rail on a reel — bends round curves and installs fast with no splice points.", "sp": [["Conductor", "99.99 % oxygen-free copper"], ["Housing", "PVC, −40 °C to 70 °C"], ["Min. bend", "750 mm radius"], ["Joints", "None — continuous length"]], "hi": ["Low voltage drop", "Low noise", "Long service life"]}, {"n": "Copper Headed Rail", "c": "power", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/copper-headed-rail.webp", "key": ["495–1,000 A", "Heavy duty"], "d": "Steel rail with a copper running head for high-current feeds on steel-plant and port cranes.", "sp": [["Current", "495 – 1,000 A continuous"], ["Models", "CMK/F 45/50 … 45/300"], ["Resistance", "0.178 – 0.051 Ω / km"]], "hi": ["High amperage", "Mill duty", "Port & steel plants"]}, {"n": "C-Rail Festoon System", "c": "power", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/festoon-system-c-rail.webp", "key": ["SS304 · SS316", "30×32 track"], "d": "Stainless C-track with cable trolleys and brackets that carry festoon cables neatly along the crane bridge.", "sp": [["Track", "C-rail, 30×32"], ["Material", "SS304 general · SS316 marine"], ["Includes", "Trolleys, brackets, festoon cable"]], "hi": ["Prevents cable wear", "Corrosion resistant", "Outdoor & marine"]}, {"n": "Current Collectors", "c": "power", "img": "https://www.cmkindia.com/wp-content/uploads/2026/07/Gravity-Type-Current-Collector.webp", "key": ["125 A", "250 A"], "d": "Gravity-type and copper-shoe collectors that pick power off DSL busbars and angle conductors with steady contact.", "sp": [["Ratings", "125 A · 250 A"], ["Types", "Gravity, copper shoe, MS angle"], ["Use", "EOT cranes, crab feeds"]], "hi": ["Continuous pickup", "Low wear", "Easy to replace"]}];
-  const CAT = {"all": "All", "eot": "EOT crane components", "power": "Power distribution", "cable": "Cables", "safety": "Safety", "auto": "Automation"};
-  const PH = '<div class="p-ph"><svg viewBox="0 0 60 60" fill="none" stroke="#FF5B1F" stroke-width="2"><rect x="8" y="14" width="44" height="32" rx="4"/><circle cx="22" cy="30" r="6"/><path d="M34 24h12M34 30h12M34 36h8"/></svg><small>PHOTO TO FOLLOW</small></div>';
-  const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-  const pic = x => x.img ? `<img src="${x.img}" alt="${esc(x.n)}" loading="lazy" referrerpolicy="no-referrer" data-try="0">` : PH;
-  // the product photos are served by a slow third-party host: retry twice, then fall back to the placeholder
-  document.addEventListener('error', e => {
-    const im = e.target; if (!(im instanceof HTMLImageElement) || im.dataset.try == null) return;
-    const n = +im.dataset.try;
-    if (n < 2) { im.dataset.try = n + 1; setTimeout(() => { im.src = im.src.split('?')[0] + '?r=' + (n + 1); }, 1200 * (n + 1)); }
-    else { const card = im.closest('.p-card'); if (card) { card.remove(); cards.splice(cards.indexOf(card), 1); apply(); } else im.outerHTML = PH; }
-  }, true);
-  const grid = document.getElementById('pGrid'), more = document.getElementById('pMore');
-  grid.innerHTML = P.map((x, i) => `<button class="p-card" data-c="${x.c}" data-i="${i}" aria-haspopup="dialog">
-    <div class="p-img"><span class="ix">${String(i + 1).padStart(2, '0')}</span>${pic(x)}</div>
-    <span class="p-go"><svg width="12" height="12" viewBox="0 0 14 14"><path d="M1 7h11M7.5 2.5 12 7l-4.5 4.5" stroke="#fff" stroke-width="1.6" fill="none"/></svg></span>
-    <div class="p-body"><span class="cat">${CAT[x.c]}</span><h3>${esc(x.n)}</h3><div class="p-keys">${x.key.map(k => `<span>${esc(k)}</span>`).join('')}</div></div>
-  </button>`).join('');
-  const cards = [...grid.children];
-  let cat = 'all', open = false;
-  const LIMIT = () => innerWidth < 820 ? 8 : 12;
-  function apply() {
-    const list = cards.filter(c => cat === 'all' || c.dataset.c === cat);
-    cards.forEach(c => c.hidden = true);
-    list.forEach((c, i) => c.hidden = !open && i >= LIMIT());
-    more.parentElement.style.display = list.length > LIMIT() && !open ? '' : 'none';
-  }
-  document.getElementById('pFilters').addEventListener('click', e => {
-    const b = e.target.closest('button'); if (!b) return;
-    [...b.parentElement.children].forEach(x => x.classList.toggle('on', x === b));
-    cat = b.dataset.p; apply();
-  });
-  more.addEventListener('click', () => { open = true; apply(); });
-  addEventListener('resize', apply); apply();
-
-  const dlg = document.getElementById('pDlg');
-  let last = null;
-  function show(i) {
-    const x = P[i]; last = document.activeElement;
-    document.getElementById('pdImg').innerHTML = pic(x);
-    document.getElementById('pdCat').textContent = CAT[x.c];
-    document.getElementById('pdName').textContent = x.n;
-    document.getElementById('pdDesc').textContent = x.d;
-    document.getElementById('pdSpec').innerHTML = x.sp.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('');
-    document.getElementById('pdHi').innerHTML = x.hi.map(h => `<span>${esc(h)}</span>`).join('');
-    dlg.classList.add('on'); document.documentElement.style.overflow = 'hidden';
-    dlg.querySelector('.p-x').focus();
-  }
-  function hide() { dlg.classList.remove('on'); document.documentElement.style.overflow = ''; last && last.focus && last.focus({ preventScroll: true }); }
-  grid.addEventListener('click', e => { const c = e.target.closest('.p-card'); if (c) show(+c.dataset.i); });
-  dlg.addEventListener('click', e => { if (e.target.closest('[data-close]')) hide(); });
-  addEventListener('keydown', e => { if (e.key === 'Escape' && dlg.classList.contains('on')) hide(); });
+function hide() { dlg.classList.remove('on'); document.documentElement.style.overflow = ''; last && last.focus && last.focus({ preventScroll: true }); }
+grid.addEventListener('click', e => { const c = e.target.closest('.p-card'); if (c) show(+c.dataset.i); });
+dlg.addEventListener('click', e => { if (e.target.closest('[data-close]')) hide(); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && dlg.classList.contains('on')) hide(); });
 })();
 </script>
 </body>
